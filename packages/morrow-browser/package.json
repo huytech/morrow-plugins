@@ -1,0 +1,48 @@
+{
+  "name": "@deepseek-ai/dsh-morrow-browser",
+  "version": "1.1.4",
+  "description": "Morrow Browser Chrome control over the built-in MCP client",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "extension/**/*",
+    "icon.svg",
+    "locale/*.json",
+    "lib/**/*.js",
+    "README.md",
+    "skills/**/*"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "node ../../scripts/build-plugin.mjs",
+    "test": "node tests/dom-runtime.test.mjs",
+    "test:e2e": "node tests/browser-e2e.test.mjs",
+    "pack:tgz": "pnpm run build; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; pnpm --config.node-linker=hoisted pack"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.3",
+    "ws": "^8.18.3",
+    "zod": "^3.25.76"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.0.5-alpha.1",
+    "@deepseek-ai/dsh-mcp-client": "^1.1.0",
+    "@deepseek-ai/dsh-skill": "^1.1.0",
+    "@deepseek-ai/dsh-system-prompt": "^1.1.0"
+  },
+  "icon": "./icon.svg"
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: morrow-browser
+      name: '@deepseek-ai/dsh-morrow-browser'

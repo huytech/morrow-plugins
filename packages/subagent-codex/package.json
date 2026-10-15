@@ -1,0 +1,43 @@
+{
+  "name": "@deepseek-ai/dsh-subagent-codex",
+  "version": "1.1.1",
+  "description": "One-shot Codex subagent provider over the official app-server protocol",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "lib/**/*.js"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "node ../../scripts/build-plugin.mjs",
+    "pack:tgz": "pnpm run build; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; pnpm --config.node-linker=hoisted pack"
+  },
+  "dependencies": {
+    "@openai/codex": "0.153.4"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.0.5-alpha.1",
+    "@deepseek-ai/dsh-llm": "1.1.1",
+    "@deepseek-ai/dsh-session": "1.1.1",
+    "@deepseek-ai/dsh-subagent": "1.1.1",
+    "@deepseek-ai/dsh-subprocess": "1.1.1",
+    "@deepseek-ai/dsh-timeout": "1.1.1"
+  },
+  "icon": "./icon.svg"
+}

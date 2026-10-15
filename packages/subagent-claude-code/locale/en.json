@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Claude Code Subagent",
+    "description": "Run delegated tasks with native Claude Code."
+  }
+}

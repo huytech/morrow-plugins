@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Morrow Browser</title>
+    <style>
+      :root { color-scheme: light; --accent: #955a16; --accent-hover: #a86a20; --ink: #172033; --muted: #667085; --line: #e4e7ec; --soft: #f7f8fa; --success: #16a36a; --warning: #d97706; --off: #98a2b3; }
+      * { box-sizing: border-box; }
+      body { margin: 0; width: 344px; color: var(--ink); background: #fff; font: 13px/1.45 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      header { display: flex; align-items: center; gap: 11px; padding: 18px 18px 14px; }
+      .brand-mark { display: block; width: 42px; height: 42px; border-radius: 11px; }
+      h1 { margin: 0; font-size: 15px; line-height: 1.2; letter-spacing: -.01em; }
+      .subtitle { margin-top: 3px; color: var(--muted); font-size: 12px; }
+      main { padding: 0 18px 18px; }
+      .status-card { padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--soft); }
+      .status-row { display: flex; align-items: center; gap: 9px; }
+      .status-dot { width: 9px; height: 9px; flex: 0 0 auto; border-radius: 50%; background: var(--off); box-shadow: 0 0 0 4px rgba(152, 162, 179, .13); }
+      .status-dot.connected { background: var(--success); box-shadow: 0 0 0 4px rgba(22, 163, 106, .13); }
+      .status-dot.waiting { background: var(--warning); box-shadow: 0 0 0 4px rgba(217, 119, 6, .13); }
+      #status-title { font-weight: 650; }
+      #status-detail { margin: 7px 0 0 18px; color: var(--muted); font-size: 12px; }
+      .hint { display: flex; gap: 8px; margin: 12px 2px 0; color: var(--muted); font-size: 12px; }
+      .hint svg { width: 15px; height: 15px; flex: 0 0 auto; margin-top: 1px; color: var(--accent); }
+      .actions { display: grid; grid-template-columns: 1fr auto; gap: 8px; margin-top: 15px; }
+      button { min-height: 38px; padding: 0 14px; border: 1px solid transparent; border-radius: 9px; font: inherit; font-weight: 650; cursor: pointer; }
+      button:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid rgba(149, 90, 22, .2); outline-offset: 2px; }
+      #connect { color: #fff; background: var(--accent); }
+      #connect:hover { background: var(--accent-hover); }
+      #disconnect { color: #475467; border-color: var(--line); background: #fff; }
+      #disconnect:hover { background: var(--soft); }
+      button:disabled { opacity: .55; cursor: default; }
+      details { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
+      summary { width: fit-content; color: var(--muted); font-size: 12px; cursor: pointer; user-select: none; }
+      label { display: block; margin: 11px 0 5px; color: #475467; font-size: 12px; font-weight: 600; }
+      input { width: 100%; height: 36px; padding: 0 10px; border: 1px solid #d0d5dd; border-radius: 8px; color: var(--ink); background: #fff; font: 12px ui-monospace, SFMono-Regular, Consolas, monospace; }
+      .settings-note { margin: 6px 0 0; color: var(--muted); font-size: 11px; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img class="brand-mark" src="icons/icon-48.png" alt="" />
+      <div><h1>Morrow Browser</h1><div class="subtitle">Chrome control for Morrow</div></div>
+    </header>
+    <main>
+      <section class="status-card" aria-live="polite">
+        <div class="status-row"><span id="status-dot" class="status-dot"></span><span id="status-title">Checking connection…</span></div>
+        <p id="status-detail">Please wait a moment.</p>
+      </section>
+      <div class="hint">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z" stroke="currentColor" stroke-width="1.8"/><path d="M12 10v6M12 7.5v.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span>You can keep using Chrome normally. Morrow controls tabs only when you ask.</span>
+      </div>
+      <div class="actions"><button id="connect">Connect to Morrow</button><button id="disconnect">Disconnect</button></div>
+      <details>
+        <summary>Connection settings</summary>
+        <label for="url">Local bridge address</label>
+        <input id="url" value="ws://127.0.0.1:8766" spellcheck="false" />
+        <p class="settings-note">Change this only if your Morrow configuration uses another port.</p>
+      </details>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
