@@ -1,0 +1,45 @@
+{
+  "name": "@huytech/morrow-memory-memorix",
+  "version": "0.8.2",
+  "description": "Memorix connector with profile, working-note, and verified-lesson memory for Morrow",
+  "type": "module",
+  "main": "./index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "index.js",
+    "outbox.js",
+    "profile.js",
+    "profile-extractor.js",
+    "recall.js",
+    "runtime.js",
+    "working-memory.js",
+    "icon.svg",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.22.3",
+    "dsh": ">=1.0.8 <2.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huytech/morrow-plugins.git",
+    "directory": "packages/memorix-memory"
+  }
+}

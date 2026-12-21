@@ -1,0 +1,4 @@
+- insert:
+    - id: morrow-pet-notify
+      name: '@huytech/morrow-pet-notify'
+      config: {}

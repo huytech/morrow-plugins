@@ -1,0 +1,27 @@
+export declare const en: {
+    readonly tabTitle: "Follow-ups";
+    readonly title: "Follow-ups";
+    readonly active: "Following";
+    readonly done: "Done";
+    readonly dismissed: "Hidden";
+    readonly emptyActive: "Nothing to follow up.";
+    readonly emptyDone: "No completed follow-ups.";
+    readonly emptyDismissed: "No hidden follow-ups.";
+    readonly complete: "Done";
+    readonly dismiss: "Hide";
+    readonly restore: "Restore";
+    readonly openSession: "Open conversation";
+    readonly nextAction: "Next step";
+    readonly due: "Due";
+    readonly dueNow: "Due now";
+    readonly completed: "Completed";
+    readonly cancelled: "Cancelled";
+    readonly superseded: "Replaced";
+    readonly checkIn: "Check-in";
+    readonly reminded: "Reminder shown";
+    readonly unavailable: "Proactive Assistant is unavailable.";
+    readonly saveFailed: "The status was not saved. Try again.";
+};
+export declare const vi: Record<keyof typeof en, string>;
+export declare const zh: Record<keyof typeof en, string>;
+export type ProactiveLocaleKey = keyof typeof en;

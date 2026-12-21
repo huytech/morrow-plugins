@@ -1,0 +1,3 @@
+- insert:
+    - id: google-workspace
+      name: '@huytech/morrow-connector-google-workspace'

@@ -1,0 +1,40 @@
+{
+  "name": "@huytech/morrow-pet-notify",
+  "version": "0.6.3",
+  "type": "module",
+  "description": "Lightweight Morrow desktop pet and session notification overlay",
+  "license": "MIT",
+  "author": "HuyTech",
+  "engines": {
+    "node": ">=24.22.3",
+    "dsh": ">=1.0.8 <2.0.0"
+  },
+  "main": "index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "controller.js",
+    "icon.svg",
+    "helper/bin/MorrowPet.exe",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md",
+    "THIRD-PARTY-LICENSES/Apache-2.0.txt"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huytech/morrow-plugins.git",
+    "directory": "packages/pet-notify"
+  }
+}

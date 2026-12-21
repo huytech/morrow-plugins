@@ -1,0 +1,3 @@
+- insert:
+    - id: proactive-assistant
+      name: '@huytech/morrow-proactive-assistant'

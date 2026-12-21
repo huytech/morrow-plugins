@@ -1,0 +1,4 @@
+# Standalone activation patch for the Morrow image-generation plugin.
+- insert:
+    - id: image-gen
+      name: "@huytech/morrow-image-generator"

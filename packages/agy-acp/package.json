@@ -1,0 +1,73 @@
+{
+  "name": "@huytech/morrow-agent-agy-acp",
+  "version": "0.3.2",
+  "description": "Standalone Agy ACP subagent provider bundle for Morrow",
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./lib/types/index.d.ts",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "icon.svg",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.22.3",
+    "dsh": ">=1.1.2 <2.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-primitives",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-session-panel",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ],
+      "platform": "web"
+    }
+  },
+  "dependencies": {
+    "@agentclientprotocol/sdk": "1.4.0",
+    "@deepseek-ai/dsh-subagent-acp": "workspace:1.1.2",
+    "zod": "4.6.6"
+  },
+  "bundledDependencies": [
+    "@deepseek-ai/dsh-subagent-acp"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.2.0",
+    "@deepseek-ai/dsh-settings": ">=1.1.2 <2.0.0",
+    "@deepseek-ai/dsh-subagent": ">=1.1.2 <2.0.0",
+    "@deepseek-ai/dsh-tools": ">=1.1.2 <2.0.0",
+    "@deepseek-ai/schemastery": "~3.20.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huytech/morrow-plugins.git",
+    "directory": "packages/agy-acp"
+  }
+}

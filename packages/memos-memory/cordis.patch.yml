@@ -1,0 +1,37 @@
+- insert:
+    - id: memos-local-memory
+      name: '@huytech/morrow-memory-memos'
+      config:
+        enabled: true
+        profileId: default
+        home: ''
+        recallEnabled: true
+        captureEnabled: true
+        toolsEnabled: true
+        hostLlmEnabled: true
+        compoundMode: true
+        telemetryEnabled: false
+        memoryProvider: custom-api
+        memoryModel: gpt-5.6-terra
+        memoryReasoningEffort: ''
+        memoryEndpoint: https://ai-gateway.ttgvn.com/v1
+        memoryCredentialRef: GATEWAY_API_KEY
+        skillEvolverEndpoint: https://ai-gateway.ttgvn.com/v1
+        skillEvolverCredentialRef: GATEWAY_API_KEY
+        skillEvolverProvider: custom-api
+        skillEvolverModel: gpt-5.6-terra
+        embeddingProvider: custom-api
+        embeddingEndpoint: https://api.voyageai.com/v1
+        embeddingCredentialRef: MEMOS_EMBEDDING_API_KEY
+        embeddingModel: voyage-4
+        embeddingDimensions: 1024
+        viewerEnabled: true
+        viewerPort: 18801
+        recallTimeoutMs: 3000
+        contextMaxChars: 6000
+        toolResultMaxChars: 1200
+        failOnStartupError: false
+        profileLearningEnabled: true
+        profileMaxItems: 80
+        profilePromptMaxChars: 6000
+        profileBackfillLimit: 24

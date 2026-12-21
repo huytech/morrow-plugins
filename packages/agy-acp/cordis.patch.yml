@@ -1,0 +1,23 @@
+- insert:
+    - id: agy-activity
+      name: '@huytech/morrow-agent-agy-acp'
+    - id: agy-acp
+      name: '@deepseek-ai/dsh-subagent-acp'
+      config:
+        providerName: agy
+        command: agy
+        args:
+          - acp
+          - --disable-telemetry
+        permission: allow
+        env: {}
+        disposeEofGraceMs: 6000
+        disposeGraceMs: 3000
+    - id: tool-subagent-agy
+      name: '@deepseek-ai/dsh-tool-subagent'
+      config:
+        provider: agy
+        toolName: subagent_agy
+        modelSelection: false
+        modelDiscovery: false
+        maxDepth: provider-managed

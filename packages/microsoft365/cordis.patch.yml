@@ -1,0 +1,3 @@
+- insert:
+    - id: microsoft365
+      name: '@huytech/morrow-connector-microsoft365'

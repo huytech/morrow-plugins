@@ -1,21 +1,24 @@
 # Morrow Plugins
 
-Optional Morrow plugin packages.
+Public distribution repository for optional Morrow plugins.
 
-This repository keeps each plugin as an independently installable package so the app can show separate plugin toggles in Settings. Product SDKs and Windows x64 binaries are bundled into the plugin tarballs; Morrow/DSH runtime packages stay external and are provided by the running app.
+This repository contains installable runtime packages, plugin documentation, icons, licenses, and the public Plugin Market index. The private Morrow application source, credentials, user configuration, and personal data are not published here.
+
+## Catalog
+
+Morrow reads `plugin-index.json` from the default branch. Every listed version points to an immutable commit and package directory in this repository.
 
 ## Packages
 
-- `@huynp/morrow-subagent-codex`
-- `@huynp/morrow-subagent-claude-code`
-- `@deepseek-ai/dsh-morrow-browser`
+- Microsoft 365
+- Google Workspace
+- MemOS Memory
+- Memorix Memory
+- Image Generator
+- Agy ACP Subagent
+- Assistant Inbox
+- Pixel Office
+- Morrow Follow-ups
+- Morrow Pet
 
-## Build
-
-```sh
-pnpm install --ignore-scripts --no-optional --config.node-linker=hoisted
-pnpm run build
-pnpm run pack:tgz
-```
-
-Tarballs are emitted inside each package directory.
+Packages are installed only when selected in Morrow. Merely loading the catalog does not add plugin runtime cost to the app.

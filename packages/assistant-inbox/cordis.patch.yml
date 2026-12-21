@@ -1,0 +1,3 @@
+- insert:
+    - id: assistant-inbox
+      name: '@huytech/morrow-assistant-inbox'

@@ -1,0 +1,150 @@
+/** Native Cordis adapter for DeepSeek Harness. */
+import type { Context, Volatile } from "@deepseek-ai/cordis";
+import { createUserMessage } from "@deepseek-ai/dsh-llm";
+import Schema from "@deepseek-ai/schemastery";
+import { type ResolvedConfig } from "@memtensor/memos-local-plugin/dist/core/config/index.js";
+import { type DeepSeekHarnessHostLlmBridge, type DeepSeekHarnessLlmRoute } from "./host-llm.js";
+export declare const name = "memos-local-memory";
+export declare const inject: string[];
+export declare function createDeepSeekHarnessRecallMessage(text: string): ReturnType<typeof createUserMessage>;
+export declare const DEEPSEEK_HARNESS_VIEWER_PORT = 18801;
+export declare const DEEPSEEK_HARNESS_VIEWER_RETRY_DELAYS_MS: readonly [250, 500, 1000, 2000, 2000];
+export declare const DEEPSEEK_HARNESS_MAX_FOREGROUND_SEARCH_MS = 3000;
+export declare const MORROW_LOCAL_EMBEDDING_MODEL = "Xenova/all-MiniLM-L6-v2";
+export interface ResolvedMorrowConfig {
+    enabled: boolean;
+    profileId: string;
+    home: string;
+    recallEnabled: boolean;
+    captureEnabled: boolean;
+    toolsEnabled: boolean;
+    hostLlmEnabled: boolean;
+    compoundMode: boolean;
+    telemetryEnabled: boolean;
+    memoryProvider: string;
+    memoryModel: string;
+    memoryReasoningEffort: string;
+    memoryEndpoint: string;
+    memoryCredentialRef: string;
+    skillEvolverEndpoint: string;
+    skillEvolverCredentialRef: string;
+    skillEvolverProvider: string;
+    skillEvolverModel: string;
+    embeddingProvider: string;
+    embeddingEndpoint: string;
+    embeddingCredentialRef: string;
+    embeddingModel: string;
+    embeddingDimensions: number;
+    viewerEnabled: boolean;
+    viewerPort: number;
+    recallTimeoutMs: number;
+    contextMaxChars: number;
+    toolResultMaxChars: number;
+    failOnStartupError: boolean;
+    profileLearningEnabled: boolean;
+    profileMaxItems: number;
+    profilePromptMaxChars: number;
+    profileBackfillLimit: number;
+}
+export type Config = {
+    readonly [K in keyof ResolvedMorrowConfig]: Volatile<ResolvedMorrowConfig[K]>;
+};
+export declare const Config: Schema<Schemastery.ObjectS<NoInfer<{
+    enabled: Schema<boolean, boolean, "volatile-defined">;
+    profileId: Schema<string, string, "volatile-defined">;
+    home: Schema<string, string, "volatile-defined">;
+    recallEnabled: Schema<boolean, boolean, "volatile-defined">;
+    captureEnabled: Schema<boolean, boolean, "volatile-defined">;
+    toolsEnabled: Schema<boolean, boolean, "volatile-defined">;
+    hostLlmEnabled: Schema<boolean, boolean, "volatile-defined">;
+    compoundMode: Schema<boolean, boolean, "volatile-defined">;
+    telemetryEnabled: Schema<boolean, boolean, "volatile-defined">;
+    memoryProvider: Schema<string, string, "volatile-defined">;
+    memoryModel: Schema<string, string, "volatile-defined">;
+    memoryReasoningEffort: Schema<string, string, "volatile-defined">;
+    memoryEndpoint: Schema<string, string, "volatile-defined">;
+    memoryCredentialRef: Schema<string, string, "volatile-defined">;
+    skillEvolverEndpoint: Schema<string, string, "volatile-defined">;
+    skillEvolverCredentialRef: Schema<string, string, "volatile-defined">;
+    skillEvolverProvider: Schema<string, string, "volatile-defined">;
+    skillEvolverModel: Schema<string, string, "volatile-defined">;
+    embeddingProvider: Schema<string, string, "volatile-defined">;
+    embeddingEndpoint: Schema<string, string, "volatile-defined">;
+    embeddingCredentialRef: Schema<string, string, "volatile-defined">;
+    embeddingModel: Schema<string, string, "volatile-defined">;
+    embeddingDimensions: Schema<number, number, "volatile-defined">;
+    viewerEnabled: Schema<boolean, boolean, "volatile-defined">;
+    viewerPort: Schema<number, number, "volatile-defined">;
+    recallTimeoutMs: Schema<number, number, "volatile-defined">;
+    contextMaxChars: Schema<number, number, "volatile-defined">;
+    toolResultMaxChars: Schema<number, number, "volatile-defined">;
+    failOnStartupError: Schema<boolean, boolean, "volatile-defined">;
+    profileLearningEnabled: Schema<boolean, boolean, "volatile-defined">;
+    profileMaxItems: Schema<number, number, "volatile-defined">;
+    profilePromptMaxChars: Schema<number, number, "volatile-defined">;
+    profileBackfillLimit: Schema<number, number, "volatile-defined">;
+}>>, Schemastery.ObjectT<NoInfer<{
+    enabled: Schema<boolean, boolean, "volatile-defined">;
+    profileId: Schema<string, string, "volatile-defined">;
+    home: Schema<string, string, "volatile-defined">;
+    recallEnabled: Schema<boolean, boolean, "volatile-defined">;
+    captureEnabled: Schema<boolean, boolean, "volatile-defined">;
+    toolsEnabled: Schema<boolean, boolean, "volatile-defined">;
+    hostLlmEnabled: Schema<boolean, boolean, "volatile-defined">;
+    compoundMode: Schema<boolean, boolean, "volatile-defined">;
+    telemetryEnabled: Schema<boolean, boolean, "volatile-defined">;
+    memoryProvider: Schema<string, string, "volatile-defined">;
+    memoryModel: Schema<string, string, "volatile-defined">;
+    memoryReasoningEffort: Schema<string, string, "volatile-defined">;
+    memoryEndpoint: Schema<string, string, "volatile-defined">;
+    memoryCredentialRef: Schema<string, string, "volatile-defined">;
+    skillEvolverEndpoint: Schema<string, string, "volatile-defined">;
+    skillEvolverCredentialRef: Schema<string, string, "volatile-defined">;
+    skillEvolverProvider: Schema<string, string, "volatile-defined">;
+    skillEvolverModel: Schema<string, string, "volatile-defined">;
+    embeddingProvider: Schema<string, string, "volatile-defined">;
+    embeddingEndpoint: Schema<string, string, "volatile-defined">;
+    embeddingCredentialRef: Schema<string, string, "volatile-defined">;
+    embeddingModel: Schema<string, string, "volatile-defined">;
+    embeddingDimensions: Schema<number, number, "volatile-defined">;
+    viewerEnabled: Schema<boolean, boolean, "volatile-defined">;
+    viewerPort: Schema<number, number, "volatile-defined">;
+    recallTimeoutMs: Schema<number, number, "volatile-defined">;
+    contextMaxChars: Schema<number, number, "volatile-defined">;
+    toolResultMaxChars: Schema<number, number, "volatile-defined">;
+    failOnStartupError: Schema<boolean, boolean, "volatile-defined">;
+    profileLearningEnabled: Schema<boolean, boolean, "volatile-defined">;
+    profileMaxItems: Schema<number, number, "volatile-defined">;
+    profilePromptMaxChars: Schema<number, number, "volatile-defined">;
+    profileBackfillLimit: Schema<number, number, "volatile-defined">;
+}>>, "plain">;
+export declare function resolveMorrowConfig(config: Config): ResolvedMorrowConfig;
+/** Keep DSH foreground memory work within the product-level 3s SLA. */
+export declare function deepSeekHarnessSearchTimeoutMs(configuredMs: number): number;
+export declare function deepSeekHarnessMemoryGuidance(toolsEnabled: boolean): string;
+export declare function defaultDeepSeekHarnessHome(configuredHome: string, env?: NodeJS.ProcessEnv, userHome?: string): string;
+/** Use DSH's configured model only when MemOS has no explicit LLM provider. */
+export declare function configureDeepSeekHarnessHostLlm(config: ResolvedConfig, enabled: boolean): ResolvedConfig;
+/** Apply Morrow's product policy without changing MemOS algorithm code. */
+export declare function configureMorrowMemoryPolicy(config: ResolvedConfig, compoundMode: boolean, telemetryEnabled: boolean): ResolvedConfig;
+export declare function configuredMemoryRoute(config: ResolvedMorrowConfig): DeepSeekHarnessLlmRoute | undefined;
+export declare function configureDirectMemoryLlm(config: ResolvedConfig, endpoint: string, model: string, apiKey: string, skillEndpoint?: string, skillModel?: string, skillApiKey?: string): ResolvedConfig;
+export declare function configureDirectSummaryLlm(config: ResolvedConfig, endpoint: string, model: string, apiKey: string): ResolvedConfig;
+export declare function configureDirectSkillEvolver(config: ResolvedConfig, endpoint: string, model: string, apiKey: string): ResolvedConfig;
+export declare function configureMorrowHostModels(config: ResolvedConfig, summary: DeepSeekHarnessLlmRoute | undefined, skill: DeepSeekHarnessLlmRoute | undefined): ResolvedConfig;
+export declare function configuredEmbeddingProvider(config: ResolvedMorrowConfig): "local" | "openai_compatible";
+export declare function configuredEmbeddingModel(config: ResolvedMorrowConfig): string;
+export declare function configuredSkillRoute(config: ResolvedMorrowConfig): DeepSeekHarnessLlmRoute | undefined;
+export declare function memosModelConfigPatch(config: ResolvedMorrowConfig): Record<string, unknown>;
+export declare function memosModelConfigMatches(config: ResolvedConfig, desired: ResolvedMorrowConfig): boolean;
+export declare function configureDirectEmbedding(config: ResolvedConfig, endpoint: string, model: string, dimensions: number, apiKey: string): ResolvedConfig;
+/** Refresh exact-model capability snapshots whenever DSH replaces an adapter. */
+export declare function registerDeepSeekHarnessHostLlmCapabilityInvalidation(ctx: Context, bridge: DeepSeekHarnessHostLlmBridge): () => void;
+/** Autonomous recovery has no owning DSH turn from which to capture a route. */
+export declare function deepSeekHarnessAutoRecoveryEnabled(config: ResolvedConfig, fixedRoute: DeepSeekHarnessLlmRoute | undefined): boolean;
+/** Locate Viewer assets without depending on whether they are built yet. */
+export declare function resolveDeepSeekHarnessViewerStaticRoot(adapterDir?: string): string;
+/** Keep the unauthenticated first-run Viewer strictly on local interfaces. */
+export declare function isDeepSeekHarnessViewerLoopbackHost(host: string): boolean;
+/** Bootstrap MemOS and register all lifecycle hooks as one Cordis plugin. */
+export declare function apply(ctx: Context, volatileConfig: Config): Promise<() => Promise<void>>;

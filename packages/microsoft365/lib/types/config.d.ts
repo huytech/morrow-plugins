@@ -1,0 +1,67 @@
+import z from '@deepseek-ai/schemastery';
+import type { Volatile } from '@deepseek-ai/cordis';
+export declare const DEFAULT_SCOPES: string;
+export interface ResolvedConfig {
+    tenantId: string;
+    clientId: string;
+    delegatedScopes: string;
+    authorityUrl: string;
+    graphBaseUrl: string;
+    writeEnabled: boolean;
+    teamsEnabled: boolean;
+    sharePointEnabled: boolean;
+    oneDriveEnabled: boolean;
+    plannerEnabled: boolean;
+    mailEnabled: boolean;
+    calendarEnabled: boolean;
+    allowedSiteIds: readonly string[];
+    allowedTeamIds: readonly string[];
+    allowedChatIds: readonly string[];
+    allowedPlannerPlanIds: readonly string[];
+    maxItems: number;
+    maxTextChars: number;
+}
+export type Config = {
+    readonly [K in keyof ResolvedConfig]: Volatile<ResolvedConfig[K]>;
+};
+export declare const Config: z<Schemastery.ObjectS<NoInfer<{
+    tenantId: z<string, string, "volatile-defined">;
+    clientId: z<string, string, "volatile-defined">;
+    delegatedScopes: z<string, string, "volatile-defined">;
+    authorityUrl: z<string, string, "volatile-defined">;
+    graphBaseUrl: z<string, string, "volatile-defined">;
+    writeEnabled: z<boolean, boolean, "volatile-defined">;
+    teamsEnabled: z<boolean, boolean, "volatile-defined">;
+    sharePointEnabled: z<boolean, boolean, "volatile-defined">;
+    oneDriveEnabled: z<boolean, boolean, "volatile-defined">;
+    plannerEnabled: z<boolean, boolean, "volatile-defined">;
+    mailEnabled: z<boolean, boolean, "volatile-defined">;
+    calendarEnabled: z<boolean, boolean, "volatile-defined">;
+    allowedSiteIds: z<NoInfer<string[]>, NoInfer<string[]>, "volatile-defined">;
+    allowedTeamIds: z<NoInfer<string[]>, NoInfer<string[]>, "volatile-defined">;
+    allowedChatIds: z<NoInfer<string[]>, NoInfer<string[]>, "volatile-defined">;
+    allowedPlannerPlanIds: z<NoInfer<string[]>, NoInfer<string[]>, "volatile-defined">;
+    maxItems: z<number, number, "volatile-defined">;
+    maxTextChars: z<number, number, "volatile-defined">;
+}>>, Schemastery.ObjectT<NoInfer<{
+    tenantId: z<string, string, "volatile-defined">;
+    clientId: z<string, string, "volatile-defined">;
+    delegatedScopes: z<string, string, "volatile-defined">;
+    authorityUrl: z<string, string, "volatile-defined">;
+    graphBaseUrl: z<string, string, "volatile-defined">;
+    writeEnabled: z<boolean, boolean, "volatile-defined">;
+    teamsEnabled: z<boolean, boolean, "volatile-defined">;
+    sharePointEnabled: z<boolean, boolean, "volatile-defined">;
+    oneDriveEnabled: z<boolean, boolean, "volatile-defined">;
+    plannerEnabled: z<boolean, boolean, "volatile-defined">;
+    mailEnabled: z<boolean, boolean, "volatile-defined">;
+    calendarEnabled: z<boolean, boolean, "volatile-defined">;
+    allowedSiteIds: z<NoInfer<string[]>, NoInfer<string[]>, "volatile-defined">;
+    allowedTeamIds: z<NoInfer<string[]>, NoInfer<string[]>, "volatile-defined">;
+    allowedChatIds: z<NoInfer<string[]>, NoInfer<string[]>, "volatile-defined">;
+    allowedPlannerPlanIds: z<NoInfer<string[]>, NoInfer<string[]>, "volatile-defined">;
+    maxItems: z<number, number, "volatile-defined">;
+    maxTextChars: z<number, number, "volatile-defined">;
+}>>, "plain">;
+export declare function scopes(config: ResolvedConfig): string[];
+export declare function validateConfig(config: ResolvedConfig): void;

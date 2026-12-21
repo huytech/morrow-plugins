@@ -1,0 +1,12 @@
+- insert:
+    - id: memorix-memory-guidance
+      name: '@huytech/morrow-memory-memorix'
+    - id: mcp-server-memorix
+      name: '@deepseek-ai/dsh-mcp-manager/server'
+      config:
+        serverName: memorix
+        transport: streamable-http
+        url: http://127.0.0.1:3211/mcp
+        startupTimeoutMs: 90000
+        toolCallTimeoutMs: 120000
+        toolLoading: on-demand
