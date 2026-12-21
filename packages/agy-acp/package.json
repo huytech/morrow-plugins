@@ -15,6 +15,7 @@
       "types": "./lib/types/client/index.d.ts",
       "default": "./lib/client.js"
     },
+    "./acp": "./lib/acp.js",
     "./package.json": "./package.json",
     "./icon": "./icon.svg",
     "./cordis.patch.yml": "./cordis.patch.yml"
@@ -24,6 +25,7 @@
     "icon.svg",
     "lib/index.js",
     "lib/client.js",
+    "lib/acp.js",
     "lib/types/**/*.d.ts",
     "README.md",
     "LICENSE"
@@ -50,18 +52,16 @@
       "platform": "web"
     }
   },
-  "dependencies": {
-    "@agentclientprotocol/sdk": "1.4.0",
-    "@deepseek-ai/dsh-subagent-acp": "workspace:1.1.2",
-    "zod": "4.6.6"
-  },
-  "bundledDependencies": [
-    "@deepseek-ai/dsh-subagent-acp"
-  ],
   "peerDependencies": {
     "@deepseek-ai/cordis": "~4.2.0",
+    "@deepseek-ai/dsh-agent": ">=1.1.2 <2.0.0",
+    "@deepseek-ai/dsh-brand": ">=1.1.2 <2.0.0",
+    "@deepseek-ai/dsh-llm": ">=1.1.2 <2.0.0",
+    "@deepseek-ai/dsh-session": ">=1.1.2 <2.0.0",
     "@deepseek-ai/dsh-settings": ">=1.1.2 <2.0.0",
     "@deepseek-ai/dsh-subagent": ">=1.1.2 <2.0.0",
+    "@deepseek-ai/dsh-subprocess": ">=1.1.2 <2.0.0",
+    "@deepseek-ai/dsh-timeout": ">=1.1.2 <2.0.0",
     "@deepseek-ai/dsh-tools": ">=1.1.2 <2.0.0",
     "@deepseek-ai/schemastery": "~3.20.0"
   },

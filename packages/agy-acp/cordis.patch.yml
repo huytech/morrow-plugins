@@ -2,7 +2,7 @@
     - id: agy-activity
       name: '@huytech/morrow-agent-agy-acp'
     - id: agy-acp
-      name: '@deepseek-ai/dsh-subagent-acp'
+      name: '@huytech/morrow-agent-agy-acp/acp'
       config:
         providerName: agy
         command: agy

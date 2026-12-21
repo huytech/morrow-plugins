@@ -8,17 +8,7 @@ importers:
 
   .: {}
 
-  packages/agy-acp:
-    dependencies:
-      '@agentclientprotocol/sdk':
-        specifier: 1.4.0
-        version: 1.4.0(zod@4.6.6)
-      '@deepseek-ai/dsh-subagent-acp':
-        specifier: workspace:1.1.2
-        version: link:../vendor-dsh-subagent-acp
-      zod:
-        specifier: 4.6.6
-        version: 4.6.6
+  packages/agy-acp: {}
 
   packages/assistant-inbox: {}
 
@@ -57,21 +47,7 @@ importers:
         specifier: 4.6.6
         version: 4.6.6
 
-  packages/vendor-dsh-subagent-acp:
-    dependencies:
-      '@agentclientprotocol/sdk':
-        specifier: 1.4.0
-        version: 1.4.0(zod@4.6.6)
-      zod:
-        specifier: 4.6.6
-        version: 4.6.6
-
 packages:
-
-  '@agentclientprotocol/sdk@1.4.0':
-    resolution: {integrity: sha512-/eufudw+aFY1LKLolT6yFE6UMmYRl7fMJ/DEONSIyR6wI3slHWITBsANRGqXEY8FRzqUxwh7QEaGiZHcJPVThg==}
-    peerDependencies:
-      zod: ^3.25.0 || ^4.0.0
 
   '@azure/msal-common@16.18.0':
     resolution: {integrity: sha512-s8KSGftv9kpQDD4RpOPTdsyK3SjSIKdCNDfAjeWOQAKi/EkNZ0Bk9ePZS+rUdYXXSSuQH5n992+zOZFP60W+uw==}
@@ -758,10 +734,6 @@ packages:
     resolution: {integrity: sha512-4UmzQUF5fxvfcYHlbjBmejU+w+hbDnWFx4aS8kBx7nPBHcO2SqPbpAG8snbdg+Xse4pRefR98hgjFgIMCI/UhA==}
 
 snapshots:
-
-  '@agentclientprotocol/sdk@1.4.0(zod@4.6.6)':
-    dependencies:
-      zod: 4.6.6
 
   '@azure/msal-common@16.18.0': {}
 
