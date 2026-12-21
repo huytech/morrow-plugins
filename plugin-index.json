@@ -1,0 +1,403 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Morrow Plugins",
+    "vi": "Plugin Morrow"
+  },
+  "description": {
+    "en": "Official standalone plugins maintained for Morrow.",
+    "vi": "Các plugin độc lập chính thức dành cho Morrow."
+  },
+  "metadata": {
+    "categories": {
+      "assistant": {
+        "title": {
+          "en": "Assistant",
+          "vi": "Trợ lý"
+        }
+      },
+      "desktop": {
+        "title": {
+          "en": "Desktop",
+          "vi": "Màn hình"
+        }
+      },
+      "connectors": {
+        "title": {
+          "en": "Connectors",
+          "vi": "Kết nối"
+        }
+      },
+      "memory": {
+        "title": {
+          "en": "Memory",
+          "vi": "Bộ nhớ"
+        }
+      },
+      "creative": {
+        "title": {
+          "en": "Creative",
+          "vi": "Sáng tạo"
+        }
+      },
+      "workspace": {
+        "title": {
+          "en": "Workspace",
+          "vi": "Không gian làm việc"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@huytech/morrow-proactive-assistant",
+      "title": {
+        "en": "Morrow Follow-ups",
+        "vi": "Theo dõi chủ động"
+      },
+      "description": {
+        "en": "Tracks unresolved commitments across conversations and delivers lightweight reminders without adding Session turns.",
+        "vi": "Theo dõi việc chưa hoàn tất giữa các cuộc trò chuyện và nhắc việc nhẹ mà không tạo thêm lượt chat."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDggMzggMjVsMTggNy0xOCA3LTYgMTctNi0xNy0xOC03IDE4LTdaIiBmaWxsPSIjRTdCNjQwIi8+PGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iNiIgZmlsbD0iIzI0MUYxNiIvPjwvc3ZnPgo=",
+      "author": "HuyTech",
+      "repository": {
+        "url": "https://github.com/huytech/morrow-plugins",
+        "directory": "packages/proactive-assistant"
+      },
+      "metadata": {
+        "category": "assistant"
+      },
+      "versions": [
+        {
+          "version": "0.5.7",
+          "publishTimestamp": 1797583303,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-plugins",
+            "commit": "4af970abf09feabfd4b64f69971788c6d2fa6798",
+            "path": "packages/proactive-assistant"
+          },
+          "engines": {
+            "dsh": ">=1.0.8 <2.0.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huytech/morrow-pet-notify",
+      "title": {
+        "en": "Morrow Pet",
+        "vi": "Thú cưng Morrow"
+      },
+      "description": {
+        "en": "A lightweight Windows desktop companion for Morrow activity and reminder notifications.",
+        "vi": "Trợ lý nhỏ trên màn hình Windows hiển thị trạng thái hoạt động và thông báo nhắc việc của Morrow."
+      },
+      "icon": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgdmlld0JveD0iMCAwIDY0IDY0Ij4NCiAgPHRpdGxlPlJvYm90IChpbGx1c3RyYXRlZCksIHJlc3Rpbmc8L3RpdGxlPg0KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwQjFGNDUiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4NCiAgICA8cGF0aCBkPSJtMjIgNDAtNyA0djVtMjctOSA3IDR2NU0yNiA0OXY3bTEyLTd2NyIgLz4NCiAgPC9nPg0KICA8ZyBmaWxsPSIjRkZGMEQ3Ij4NCiAgICA8cGF0aCBkPSJNMjEgNTRoOHY2SDE4cS0zLTYgMy02em0xNCAwaDhxNiAwIDMgNkgzNXoiIC8+DQogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSI0OSIgcj0iNCIgLz4NCiAgICA8Y2lyY2xlIGN4PSI1MCIgY3k9IjQ5IiByPSI0IiAvPg0KICAgIDxjaXJjbGUgY3g9IjE4IiBjeT0iNDciIHI9IjIiIC8+DQogICAgPGNpcmNsZSBjeD0iNDYiIGN5PSI0NyIgcj0iMiIgLz4NCiAgPC9nPg0KICA8cGF0aCBkPSJNMjMgMzVoMThsMyAxNXEtMTIgNC0yNCAweiIgZmlsbD0iI0YyQjg1QiIgLz4NCiAgPHBhdGggZD0iTTI0IDM2aDE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNGRkY5RUQiIHN0cm9rZS13aWR0aD0iMiIgLz4NCiAgPHBhdGggZD0iTTI5IDUwaDYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRBMzQxRCIgc3Ryb2tlLXdpZHRoPSIxLjUiIC8+DQogIDxnIGZpbGw9IiMwQjFGNDUiPg0KICAgIDxyZWN0IHg9IjI5IiB5PSIzMSIgd2lkdGg9IjYiIGhlaWdodD0iNSIgLz4NCiAgICA8cmVjdCB4PSIxMSIgeT0iMTUiIHdpZHRoPSI0MiIgaGVpZ2h0PSIxMCIgcng9IjIiIC8+DQogIDwvZz4NCiAgPHJlY3QgeD0iMTYiIHk9IjUiIHdpZHRoPSIzMiIgaGVpZ2h0PSIyOCIgcng9IjMiIGZpbGw9IiNGRkYwRDciIC8+DQogIDxwYXRoIGQ9Ik00NCA2aDFxMyAwIDMgM3YyMXEwIDMtMyAzSDE5cS0zIDAtMy0zaDI4eiIgZmlsbD0iI0YyQjg1QiIgLz4NCiAgPHBhdGggZD0iTTIwIDdoMjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRjlFRCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+DQogIDxnIGZpbGw9IiMwQjFGNDUiPg0KICAgIDxjaXJjbGUgY3g9IjI1IiBjeT0iMTkiIHI9IjMuNSIgLz4NCiAgICA8Y2lyY2xlIGN4PSIzOSIgY3k9IjE5IiByPSIzLjUiIC8+DQogIDwvZz4NCiAgPGcgZmlsbD0iI0ZGRkZGRiI+DQogICAgPGNpcmNsZSBjeD0iMjQiIGN5PSIxOCIgcj0iMSIgLz4NCiAgICA8Y2lyY2xlIGN4PSIzOCIgY3k9IjE4IiByPSIxIiAvPg0KICA8L2c+DQogIDxwYXRoIGQ9Ik0yMiAxMnEzLTIgNiAwbTggMHEzLTIgNiAwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwQjFGNDUiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+DQogIDxwYXRoIGQ9Ik0yNyAyNXE1IDUgMTAgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMEIxRjQ1IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiAvPg0KICA8ZyBmaWxsPSIjRkZGOUVEIj4NCiAgICA8Y2lyY2xlIGN4PSIxOSIgY3k9IjkiIHI9IjEiIC8+DQogICAgPGNpcmNsZSBjeD0iNDQiIGN5PSIyOCIgcj0iMSIgLz4NCiAgPC9nPg0KPC9zdmc+",
+      "author": "HuyTech",
+      "repository": {
+        "url": "https://github.com/huytech/morrow-plugins",
+        "directory": "packages/pet-notify"
+      },
+      "metadata": {
+        "category": "desktop"
+      },
+      "versions": [
+        {
+          "version": "0.6.3",
+          "publishTimestamp": 1797583303,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-plugins",
+            "commit": "4af970abf09feabfd4b64f69971788c6d2fa6798",
+            "path": "packages/pet-notify"
+          },
+          "engines": {
+            "dsh": ">=1.0.8 <2.0.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huytech/morrow-connector-microsoft365",
+      "title": {
+        "en": "Microsoft 365",
+        "vi": "Microsoft 365"
+      },
+      "description": {
+        "en": "Connects Morrow to Outlook, Calendar, Teams, SharePoint, Planner, and OneDrive with delegated Microsoft Graph access.",
+        "vi": "Kết nối Morrow với Outlook, Calendar, Teams, SharePoint, Planner và OneDrive qua quyền Microsoft Graph được ủy quyền."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij48cmVjdCB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHJ4PSI3IiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjExIiBoZWlnaHQ9IjExIiBmaWxsPSIjZjI1MDIyIi8+PHJlY3QgeD0iMTkiIHk9IjYiIHdpZHRoPSIxMSIgaGVpZ2h0PSIxMSIgZmlsbD0iIzdmYmEwMCIvPjxyZWN0IHg9IjYiIHk9IjE5IiB3aWR0aD0iMTEiIGhlaWdodD0iMTEiIGZpbGw9IiMwMGE0ZWYiLz48cmVjdCB4PSIxOSIgeT0iMTkiIHdpZHRoPSIxMSIgaGVpZ2h0PSIxMSIgZmlsbD0iI2ZmYjkwMCIvPjwvc3ZnPgo=",
+      "author": "HuyTech",
+      "repository": {
+        "url": "https://github.com/huytech/morrow-plugins",
+        "directory": "packages/microsoft365"
+      },
+      "metadata": {
+        "category": "connectors"
+      },
+      "versions": [
+        {
+          "version": "0.1.7",
+          "publishTimestamp": 1797585018,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-plugins",
+            "commit": "4af970abf09feabfd4b64f69971788c6d2fa6798",
+            "path": "packages/microsoft365"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-alpha.4 <2.0.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huytech/morrow-connector-google-workspace",
+      "title": {
+        "en": "Google Workspace",
+        "vi": "Google Workspace"
+      },
+      "description": {
+        "en": "Connects Gmail, Google Calendar, Drive, Contacts, and Tasks to Morrow through personal OAuth credentials.",
+        "vi": "Kết nối Gmail, Google Calendar, Drive, Contacts và Tasks với Morrow bằng thông tin OAuth cá nhân."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3QgeD0iOCIgeT0iOCIgd2lkdGg9IjIxIiBoZWlnaHQ9IjIxIiByeD0iNSIgZmlsbD0iIzQyODVGNCIvPjxyZWN0IHg9IjM1IiB5PSI4IiB3aWR0aD0iMjEiIGhlaWdodD0iMjEiIHJ4PSI1IiBmaWxsPSIjRUE0MzM1Ii8+PHJlY3QgeD0iOCIgeT0iMzUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjUiIGZpbGw9IiMzNEE4NTMiLz48cmVjdCB4PSIzNSIgeT0iMzUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjUiIGZpbGw9IiNGQkJDMDQiLz48L3N2Zz4K",
+      "author": "HuyTech",
+      "repository": {
+        "url": "https://github.com/huytech/morrow-plugins",
+        "directory": "packages/google-workspace"
+      },
+      "metadata": {
+        "category": "connectors"
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1797585018,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-plugins",
+            "commit": "4af970abf09feabfd4b64f69971788c6d2fa6798",
+            "path": "packages/google-workspace"
+          },
+          "engines": {
+            "dsh": ">=1.0.8 <2.0.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huytech/morrow-memory-memos",
+      "title": {
+        "en": "MemOS Memory",
+        "vi": "Bộ nhớ MemOS"
+      },
+      "description": {
+        "en": "Local long-term memory with automatic recall, profile learning, model configuration, and encrypted configuration backup.",
+        "vi": "Bộ nhớ dài hạn cục bộ với tự động gợi nhớ, học hồ sơ, cấu hình model và sao lưu cấu hình mã hóa."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBmaWxsPSJub25lIiB2ZXJzaW9uPSIxLjEiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MC4wMDAwMDM4MTQ2OTcyNjYiIHZpZXdCb3g9IjAgMCA0MCA0MC4wMDAwMDM4MTQ2OTcyNjYiPjxkZWZzPjxjbGlwUGF0aCBpZD0ibWFzdGVyX3N2ZzBfMjA5XzA5OTAwIj48cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iNDAiIGhlaWdodD0iNDAuMDAwMDAzODE0Njk3MjY2IiByeD0iMCIvPjwvY2xpcFBhdGg+PGxpbmVhckdyYWRpZW50IHgxPSIwLjMzOTAxMzk5Mzc0MDA4MTgiIHkxPSItMC4xNjcwNjcxNTUyNDE5NjYyNSIgeDI9IjEuMjgwNTYyNjg3ODc3NTUzIiB5Mj0iMC4zNzUyNzY5NjY3NjY4NDE2NCIgaWQ9Im1hc3Rlcl9zdmcxXzE2OV8yNTkxMyI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzQwOERGQyIgc3RvcC1vcGFjaXR5PSIxIi8+PHN0b3Agb2Zmc2V0PSI1MS4wNzU4NjM4MzgxOTU4JSIgc3RvcC1jb2xvcj0iIzQwNDRFRCIgc3RvcC1vcGFjaXR5PSIxIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjQUE3NUVGIiBzdG9wLW9wYWNpdHk9IjEiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48ZyBjbGlwLXBhdGg9InVybCgjbWFzdGVyX3N2ZzBfMjA5XzA5OTAwKSI+PGc+PHBhdGggZD0iTTE3LjU5OTU3NTU4NTkzNzUsMTQuNzQ2ODg0Njg3NUMxNy42OTA4NzU1ODU5Mzc0OTgsMTQuNDc3MjY0Njg3NSwxNy43Mzc0NzU1ODU5Mzc1LDE0LjE5NDUyNDY4NzUsMTcuNzM3NDc1NTg1OTM3NSwxMy45MDk4NzQ2ODc1QzE3LjczNzQ3NTU4NTkzNzUsMTIuNDY4Mzc0Njg3NSwxNi41Njg4NzU1ODU5Mzc0OTgsMTEuMjk5ODA0Njg3NSwxNS4xMjczNzU1ODU5Mzc1LDExLjI5OTgwNDY4NzVDMTMuNjg1ODc1NTg1OTM3NSwxMS4yOTk4MDQ2ODc1LDEyLjUxNzMyNTU4NTkzNzUsMTIuNDY4Mzc0Njg3NSwxMi41MTczMjU1ODU5Mzc1LDEzLjkwOTg3NDY4NzVDMTIuNTE3MzI1NTg1OTM3NSwxNC4yNTg4NjQ2ODc1MDAwMDEsMTIuNTg3MzE1NTg1OTM3NSwxNC42MDQzMTQ2ODc1LDEyLjcyMzE3NTU4NTkzNzUsMTQuOTI1Nzg0Njg3NUMxMi42NTI1NzU1ODU5Mzc1LDE2LjI0OTQ3NDY4NzUsMTEuNTk1ODQ1NTg1OTM3NSwxNy4zMTEzOTQ2ODc0OTk5OTgsMTAuMjc0MzI1NTg1OTM3NSwxNy4zOTAwNDQ2ODc1QzEwLjI2ODI3NTU4NTkzNzUsMTcuMzkwMDA0Njg3NSwxMC4yNjIyMjU1ODU5Mzc1LDE3LjM4OTk4NDY4NzUsMTAuMjU2MTc1NTg1OTM3NSwxNy4zODk5ODQ2ODc1QzEwLjIwNDA1NTU4NTkzNzUsMTcuMzg5OTg0Njg3NSwxMC4xNTE5NDU1ODU5Mzc1LDE3LjM5MTU0NDY4NzUsMTAuMDk5OTE1NTg1OTM3NDk5LDE3LjM5NDY2NDY4NzVDMTAuMDczNjk1NTg1OTM3NSwxNy4zOTQ0OTQ2ODc1LDEwLjA0NzQ4NTU4NTkzNzUwMSwxNy4zOTM5MzQ2ODc1LDEwLjAyMTI4NTU4NTkzNzUsMTcuMzkyOTc0Njg3NUwxMC4wMTQzNTU1ODU5Mzc1MDEsMTcuNDAxMjE0Njg3NUM4LjY3MjMzNTU4NTkzNzUsMTcuNTI2MDg0Njg3NSw3LjY0NjEwNTU4NTkzNzUsMTguNjUyMjQ0Njg3NSw3LjY0NjEwNTU4NTkzNzUsMjAuMDAwMDU0Njg3NUM3LjY0NjEwNTU4NTkzNzUsMjAuMTA4OTk0Njg3NSw3LjY1MjkyNTU4NTkzNzUsMjAuMjE3ODI0Njg3NSw3LjY2NjUyNTU4NTkzNzUsMjAuMzI1OTE0Njg3NUw3LjY2MzI1NTU4NTkzNzUsMjAuMzI5Nzk0Njg3NDk5OTk4QzcuNjY3Nzg1NTg1OTM3NSwyMC4zNTEyMDQ2ODc1LDcuNjcyMDQ1NTg1OTM3NSwyMC4zNzI2NjQ2ODc1LDcuNjc2MDM1NTg1OTM3NSwyMC4zOTQxNzQ2ODc0OTk5OThDNy42ODAyMTU1ODU5Mzc1LDIwLjQyMTUwNDY4NzUsNy42ODQ4MTU1ODU5Mzc1LDIwLjQ0ODc3NDY4NzUsNy42ODk4NjU1ODU5Mzc1LDIwLjQ3NTk1NDY4NzVDNy43MDk3NzU1ODU5Mzc1LDIwLjYwNjMwNDY4NzUsNy43MTk3ODU1ODU5Mzc1LDIwLjczODA1NDY4NzUsNy43MTk3ODU1ODU5Mzc1LDIwLjg3MDA1NDY4NzVDNy43MTk3ODU1ODU5Mzc1LDIyLjMxMTYwNDY4NzUsNi41NTEyMTU1ODU5Mzc1LDIzLjQ4MDEwNDY4NzUwMDAwMyw1LjEwOTcxNTU4NTkzNzUsMjMuNDgwMTA0Njg3NTAwMDAzQzUuMDc3ODY1NTg1OTM3NSwyMy40ODAxMDQ2ODc1MDAwMDMsNS4wNDYwMDU1ODU5Mzc1LDIzLjQ3OTUwNDY4NzUsNS4wMTQxNzU1ODU5Mzc1LDIzLjQ3ODQwNDY4NzVMNS4wMDU5NTU1ODU5Mzc1LDIzLjQ4ODEwNDY4NzQ5OTk5OEMzLjY0Nzc3NTU4NTkzNzUsMjMuNTk0NzA0Njg3NSwyLjU5OTk3NTU4NTkzNzUsMjQuNzI3OTA0Njg3NSwyLjU5OTk3NTU4NTkzNzUsMjYuMDkwMjA0Njg3NDk5OTk4QzIuNTk5OTc1NTg1OTM3NSwyNy41MzE3MDQ2ODc1LDMuNzY4NTQ1NTg1OTM3NSwyOC43MDAzMDQ2ODc1LDUuMjEwMDQ1NTg1OTM3NSwyOC43MDAzMDQ2ODc1QzYuNjUxNTQ1NTg1OTM3NSwyOC43MDAzMDQ2ODc1LDcuODIwMTE1NTg1OTM3NSwyNy41MzE3MDQ2ODc1LDcuODIwMTE1NTg1OTM3NSwyNi4wOTAyMDQ2ODc0OTk5OThDNy44MjAxMTU1ODU5Mzc1LDI1LjkxNzUwNDY4NzUsNy44MDI5NjU1ODU5Mzc1LDI1Ljc0NTEwNDY4NzUsNy43Njg5MTU1ODU5Mzc1LDI1LjU3NTgwNDY4NzVDNy43NTI3MTU1ODU5Mzc1LDI1LjQ1ODAwNDY4NzUsNy43NDQ1NzU1ODU5Mzc1LDI1LjMzOTIwNDY4NzUsNy43NDQ1NzU1ODU5Mzc1LDI1LjIyMDIwNDY4NzVDNy43NDQ1NzU1ODU5Mzc1LDIzLjc3ODcwNDY4NzUsOC45MTMxNDU1ODU5Mzc1LDIyLjYxMDEwNDY4NzQ5OTk5OCwxMC4zNTQ2NDU1ODU5Mzc1LDIyLjYxMDEwNDY4NzQ5OTk5OEMxMC4zNjY2OTU1ODU5Mzc1LDIyLjYxMDEwNDY4NzQ5OTk5OCwxMC4zNzg3MzU1ODU5Mzc1LDIyLjYxMDIwNDY4NzUsMTAuMzkwNzg1NTg1OTM3NSwyMi42MTAzMDQ2ODc0OTk5OThMMTAuMzk0MDM1NTg1OTM3NSwyMi42MDY1MDQ2ODc1QzExLjc4MDAyNTU4NTkzNzUsMjIuNTMzMjA0Njg3NSwxMi44NjYyNzU1ODU5Mzc1LDIxLjM4ODAwNDY4NzUsMTIuODY2Mjc1NTg1OTM3NSwyMC4wMDAwNTQ2ODc1QzEyLjg2NjI3NTU4NTkzNzUsMTkuNzQzNDE0Njg3NSwxMi44MjgzNzU1ODU5Mzc1LDE5LjQ4ODE4NDY4NzUwMDAwMiwxMi43NTM4NzU1ODU5Mzc1LDE5LjI0MjU4NDY4NzVDMTIuNzUyNDc1NTg1OTM3NSwxOS4yMDY2ODQ2ODc1LDEyLjc1MTY3NTU4NTkzNzUsMTkuMTcwNzM0Njg3NSwxMi43NTE2NzU1ODU5Mzc1LDE5LjEzNDc2NDY4NzVDMTIuNzUxNjc1NTg1OTM3NSwxNy42OTMyNjQ2ODc1LDEzLjkyMDI3NTU4NTkzNzUsMTYuNTI0NzA0Njg3NDk5OTk4LDE1LjM2MTc3NTU4NTkzNzUsMTYuNTI0NzA0Njg3NDk5OTk4QzE1LjM3Mzc3NTU4NTkzNzUsMTYuNTI0NzA0Njg3NDk5OTk4LDE1LjM4NTg3NTU4NTkzNzUsMTYuNTI0Nzg0Njg3NTAwMDAyLDE1LjM5Nzg3NTU4NTkzNzUsMTYuNTI0OTU0Njg3NUwxNS40MTU1NzU1ODU5Mzc1LDE2LjUwMzk4NDY4NzVDMTUuNDUxMDc1NTg1OTM3NSwxNi41MDAwNDQ2ODc1LDE1LjQ4NjQ3NTU4NTkzNzUsMTYuNDk1MzY0Njg3NSwxNS41MjE4NzU1ODU5Mzc1LDE2LjQ4OTk2NDY4NzVMMTUuNTI4Njc1NTg1OTM3NSwxNi40OTkwOTQ2ODc1QzE1LjU5MjE3NTU4NTkzNzUsMTYuNDg5NjQ0Njg3NSwxNS42NTYzNzU1ODU5Mzc1LDE2LjQ4NDg5NDY4NzUsMTUuNzIwNTc1NTg1OTM3NSwxNi40ODQ4OTQ2ODc1QzE2LjQ0MTM3NTU4NTkzNzUsMTYuNDg0ODk0Njg3NSwxNy4wMjU2NzU1ODU5Mzc1LDE3LjA2OTE3NDY4NzUwMDAwMiwxNy4wMjU2NzU1ODU5Mzc1LDE3Ljc4OTkyNDY4NzVDMTcuMDI1Njc1NTg1OTM3NSwxNy45ODMwNTQ2ODc1LDE2Ljk4Mjc3NTU4NTkzNzUsMTguMTczNzc0Njg3NSwxNi45MDAxNzU1ODU5Mzc1LDE4LjM0ODMzNDY4NzVMMTYuOTIxNzc1NTg1OTM3NSwxOC4zNzc0NjQ2ODc1QzE2LjY1ODA3NTU4NTkzNzUsMTguODc3Njg0Njg3NSwxNi41MjAzNzU1ODU5Mzc1LDE5LjQzNDYxNDY4NzUsMTYuNTIwMzc1NTg1OTM3NSwyMC4wMDAwNTQ2ODc1QzE2LjUyMDM3NTU4NTkzNzUsMjAuNjQ0MDQ0Njg3NSwxNi42OTkwNzU1ODU5Mzc1LDIxLjI3NTM5NDY4NzUsMTcuMDM2NDc1NTg1OTM3NTAyLDIxLjgyMzkwNDY4NzVDMTcuMDQ5NDc1NTg1OTM3NSwyMS44NjIyMDQ2ODc1LDE3LjA2MDY3NTU4NTkzNzUsMjEuOTAxMjA0Njg3NDk5OTk4LDE3LjA3MDA3NTU4NTkzNzUwMiwyMS45NDA2MDQ2ODc1QzE3LjIzNjQ3NTU4NTkzNzQ5OCwyMi42NDE5MDQ2ODc1MDAwMDIsMTYuODAyOTc1NTg1OTM3NSwyMy4zNDUzMDQ2ODc1LDE2LjEwMTY3NTU4NTkzNzUsMjMuNTExNzA0Njg3NUMxNi4wMDMzNzU1ODU5Mzc0OTgsMjMuNTM1MTA0Njg3NTAwMDAyLDE1LjkwMjg3NTU4NTkzNzUsMjMuNTQ2OTA0Njg3NSwxNS44MDIzNzU1ODU5Mzc1LDIzLjU0NzAwNDY4NzVDMTUuNjA5ODc1NTg1OTM3NSwyMy41MDI2MDQ2ODc1LDE1LjQxMjg3NTU4NTkzNzUsMjMuNDgwMTA0Njg3NTAwMDAzLDE1LjIxNTI3NTU4NTkzNzUsMjMuNDgwMTA0Njg3NTAwMDAzQzEzLjc3Mzc3NTU4NTkzNzUsMjMuNDgwMTA0Njg3NTAwMDAzLDEyLjYwNTI3NTU4NTkzNzUsMjQuNjQ4NzA0Njg3NSwxMi42MDUyNzU1ODU5Mzc1LDI2LjA5MDIwNDY4NzQ5OTk5OEMxMi42MDUyNzU1ODU5Mzc1LDI3LjUzMTcwNDY4NzUsMTMuNzczNzc1NTg1OTM3NSwyOC43MDAzMDQ2ODc1LDE1LjIxNTI3NTU4NTkzNzUsMjguNzAwMzA0Njg3NUMxNi42NTY3NzU1ODU5Mzc1MDMsMjguNzAwMzA0Njg3NSwxNy44MjUzNzU1ODU5Mzc1LDI3LjUzMTcwNDY4NzUsMTcuODI1Mzc1NTg1OTM3NSwyNi4wOTAyMDQ2ODc0OTk5OThDMTcuODI1Mzc1NTg1OTM3NSwyNS43MDYxMDQ2ODc1LDE3Ljc0MDU3NTU4NTkzNzUsMjUuMzI2ODA0Njg3NSwxNy41NzcwNzU1ODU5Mzc1LDI0Ljk3OTIwNDY4NzVDMTcuNTcyMjc1NTg1OTM3NSwyNC45NjE5MDQ2ODc1MDAwMDIsMTcuNTY3Nzc1NTg1OTM3NSwyNC45NDQ1MDQ2ODc1LDE3LjU2MzU3NTU4NTkzNzUsMjQuOTI3MDA0Njg3NTAwMDAyQzE3LjM5NzA3NTU4NTkzNzUsMjQuMjI1NzA0Njg3NSwxNy44MzA2NzU1ODU5Mzc1LDIzLjUyMjMwNDY4NzUsMTguNTMxODc1NTg1OTM3NSwyMy4zNTU4MDQ2ODc0OTk5OTdDMTguNjgxOTc1NTg1OTM3NSwyMy4zMjAyMDQ2ODc1MDAwMDIsMTguODM2NTc1NTg1OTM3NSwyMy4zMTE2MDQ2ODc1LDE4Ljk4ODY3NTU4NTkzNzUsMjMuMzI5ODA0Njg3NUMxOS4zMTY2NzU1ODU5Mzc1LDIzLjQyOTUwNDY4NzUsMTkuNjU3NTc1NTg1OTM3NSwyMy40ODAxMDQ2ODc1MDAwMDMsMjAuMDAwNDc1NTg1OTM3NSwyMy40ODAxMDQ2ODc1MDAwMDNDMjAuMzcwMjc1NTg1OTM3NSwyMy40ODAxMDQ2ODc1MDAwMDMsMjAuNzM3ODc1NTg1OTM3NSwyMy40MjEyMDQ2ODc1LDIxLjA4OTE3NTU4NTkzNzUsMjMuMzA1NTA0Njg3NDk5OTk3QzIxLjIxNDI3NTU4NTkzNzUsMjMuMjk4NjA0Njg3NSwyMS4zNDAyNzU1ODU5Mzc1LDIzLjMwOTcwNDY4NzUwMDAwMiwyMS40NjMxNzU1ODU5Mzc1LDIzLjMzOTAwNDY4NzVDMjIuMTY0Mzc1NTg1OTM3NSwyMy41MDYxMDQ2ODc1LDIyLjU5NzI3NTU4NTkzNzUsMjQuMjA5OTA0Njg3NSwyMi40MzAxNzU1ODU5Mzc1LDI0LjkxMTAwNDY4NzVDMjIuNDA4Mjc1NTg1OTM3NSwyNS4wMDI5MDQ2ODc1LDIyLjM3NjQ3NTU4NTkzNzUsMjUuMDkyMjA0Njg3NSwyMi4zMzUyNzU1ODU5Mzc1LDI1LjE3NzMwNDY4NzQ5OTk5OEwyMi4zMzg3NzU1ODU5Mzc1LDI1LjE4MTQwNDY4NzVDMjIuMjMwNzc1NTg1OTM3NSwyNS40NzIzMDQ2ODc1LDIyLjE3NTQ3NTU4NTkzNzUsMjUuNzgwMDA0Njg3NSwyMi4xNzU0NzU1ODU5Mzc1LDI2LjA5MDIwNDY4NzQ5OTk5OEMyMi4xNzU0NzU1ODU5Mzc1LDI3LjUzMTcwNDY4NzUsMjMuMzQ0MDc1NTg1OTM3NSwyOC43MDAzMDQ2ODc1LDI0Ljc4NTU3NTU4NTkzNzUsMjguNzAwMzA0Njg3NUMyNi4yMjcwNzU1ODU5Mzc1LDI4LjcwMDMwNDY4NzUsMjcuMzk1Njc1NTg1OTM3NSwyNy41MzE3MDQ2ODc1LDI3LjM5NTY3NTU4NTkzNzUsMjYuMDkwMjA0Njg3NDk5OTk4QzI3LjM5NTY3NTU4NTkzNzUsMjQuNjQ4NzA0Njg3NSwyNi4yMjcwNzU1ODU5Mzc1LDIzLjQ4MDEwNDY4NzUwMDAwMywyNC43ODU1NzU1ODU5Mzc1LDIzLjQ4MDEwNDY4NzUwMDAwM0MyNC42MTUxNzU1ODU5Mzc1LDIzLjQ4MDEwNDY4NzUwMDAwMywyNC40NDUxNzU1ODU5Mzc1LDIzLjQ5NjgwNDY4NzUsMjQuMjc4MDc1NTg1OTM3NSwyMy41MzAwMDQ2ODc1QzI0LjE0OTI3NTU4NTkzNzUsMjMuNTM4MTA0Njg3NTAwMDAyLDI0LjAxOTU3NTU4NTkzNzUsMjMuNTI3MTA0Njg3NSwyMy44OTMyNzU1ODU5Mzc1LDIzLjQ5NzAwNDY4NzUwMDAwMkMyMy4xOTIxNzU1ODU5Mzc1LDIzLjMzMDAwNDY4NzUsMjIuNzU5Mjc1NTg1OTM3NSwyMi42MjYxMDQ2ODc1LDIyLjkyNjI3NTU4NTkzNzUsMjEuOTI1MDA0Njg3NUMyMi45MzE4NzU1ODU5Mzc1LDIxLjkwMTQwNDY4NzQ5OTk5OCwyMi45MzgxNzU1ODU5Mzc1LDIxLjg3ODAwNDY4NzUwMDAwMiwyMi45NDUxNzU1ODU5Mzc1LDIxLjg1NDcwNDY4NzVDMjMuMjk0ODc1NTg1OTM3NSwyMS4yOTkzNTQ2ODc1LDIzLjQ4MDU3NTU4NTkzNzUsMjAuNjU2Mzk0Njg3NSwyMy40ODA1NzU1ODU5Mzc1LDIwLjAwMDA1NDY4NzVDMjMuNDgwNTc1NTg1OTM3NSwxOC4wNzgwNTQ2ODc1LDIxLjkyMjQ3NTU4NTkzNzUsMTYuNTE5OTY0Njg3NSwyMC4wMDA0NzU1ODU5Mzc1LDE2LjUxOTk2NDY4NzVDMTkuNjU2Njc1NTg1OTM3NSwxNi41MTk5NjQ2ODc1LDE5LjMxNDc3NTU4NTkzNzUsMTYuNTcwOTA0Njg3NSwxOC45ODU4NzU1ODU5Mzc1LDE2LjY3MTEzNDY4NzVDMTguOTA0OTc1NTg1OTM3NSwxNi42ODY2NDQ2ODc1LDE4LjgyMjY3NTU4NTkzNzUsMTYuNjk0NDU0Njg3NSwxOC43NDAyNzU1ODU5Mzc1LDE2LjY5NDQ1NDY4NzVDMTguMDE5NDc1NTg1OTM3NSwxNi42OTQ0NTQ2ODc1LDE3LjQzNTE3NTU4NTkzNzUsMTYuMTEwMTc0Njg3NSwxNy40MzUxNzU1ODU5Mzc1LDE1LjM4OTQyNDY4NzVDMTcuNDM1MTc1NTg1OTM3NSwxNS4yNjU4MzQ2ODc1LDE3LjQ1Mjc3NTU4NTkzNzUwMiwxNS4xNDMzOTQ2ODc0OTk5OTksMTcuNDg2OTc1NTg1OTM3NSwxNS4wMjU2NjQ2ODc1QzE3LjUyNjM3NTU4NTkzNzUsMTQuOTQyMjI0Njg3NSwxNy41NjEzNzU1ODU5Mzc0OTgsMTQuODU2NzU0Njg3NSwxNy41OTE3NzU1ODU5Mzc0OTgsMTQuNzY5NjA0Njg3NUMxNy41OTUyNzU1ODU5Mzc1LDE0Ljc2MzIyNDY4NzUsMTcuNTk4Nzc1NTg1OTM3NSwxNC43NTY4NTQ2ODc1LDE3LjYwMjI3NTU4NTkzNzQ5OCwxNC43NTA1MjQ2ODc1TDE3LjU5OTU3NTU4NTkzNzUsMTQuNzQ2ODg0Njg3NVpNMjcuMjc0MDc1NTg1OTM3NSwxNC44NTc1OTQ2ODc1QzI3LjM5MTc3NTU4NTkzNzUsMTQuNTU1NDk0Njg3NSwyNy40NTIxNzU1ODU5Mzc1LDE0LjIzNDEwNDY4NzUsMjcuNDUyMTc1NTg1OTM3NSwxMy45MDk4NzQ2ODc1QzI3LjQ1MjE3NTU4NTkzNzUsMTIuNDY4Mzc0Njg3NSwyNi4yODM1NzU1ODU5Mzc1LDExLjI5OTgwNDY4NzUsMjQuODQyMDc1NTg1OTM3NSwxMS4yOTk4MDQ2ODc1QzIzLjQwMDU3NTU4NTkzNzUsMTEuMjk5ODA0Njg3NSwyMi4yMzIwNzU1ODU5Mzc1LDEyLjQ2ODM3NDY4NzUsMjIuMjMyMDc1NTg1OTM3NSwxMy45MDk4NzQ2ODc1QzIyLjIzMjA3NTU4NTkzNzUsMTUuMjUyNzA0Njg3NSwyMy4yNTA5NzU1ODU5Mzc1LDE2LjM3NjQwNDY4NzUsMjQuNTg3Mzc1NTg1OTM3NSwxNi41MDc0NzQ2ODc1TDI0LjYwMjA3NTU4NTkzNzUsMTYuNTI0OTU0Njg3NUMyNC42MTQwNzU1ODU5Mzc1LDE2LjUyNDc4NDY4NzUwMDAwMiwyNC42MjYxNzU1ODU5Mzc1LDE2LjUyNDcwNDY4NzQ5OTk5OCwyNC42MzgxNzU1ODU5Mzc1LDE2LjUyNDcwNDY4NzQ5OTk5OEMyNi4wNzk2NzU1ODU5Mzc1LDE2LjUyNDcwNDY4NzQ5OTk5OCwyNy4yNDgyNzU1ODU5Mzc1LDE3LjY5MzI2NDY4NzUsMjcuMjQ4Mjc1NTg1OTM3NSwxOS4xMzQ3NjQ2ODc1QzI3LjI0ODI3NTU4NTkzNzUsMTkuMTcwNzM0Njg3NSwyNy4yNDc0NzU1ODU5Mzc1LDE5LjIwNjY4NDY4NzUsMjcuMjQ2MDc1NTg1OTM3NSwxOS4yNDI1ODQ2ODc1QzI3LjE3MTU3NTU4NTkzNzUsMTkuNDg4MTg0Njg3NTAwMDAyLDI3LjEzMzY3NTU4NTkzNzUsMTkuNzQzNDE0Njg3NSwyNy4xMzM2NzU1ODU5Mzc1LDIwLjAwMDA1NDY4NzVDMjcuMTMzNjc1NTg1OTM3NSwyMS4zODgwMDQ2ODc1LDI4LjIxOTg3NTU4NTkzNzUsMjIuNTMzMjA0Njg3NSwyOS42MDU4NzU1ODU5Mzc1LDIyLjYwNjUwNDY4NzVMMjkuNjA5MTc1NTg1OTM3NSwyMi42MTAzMDQ2ODc0OTk5OThDMjkuNjIxMTc1NTg1OTM3NSwyMi42MTAyMDQ2ODc1LDI5LjYzMzI3NTU4NTkzNzUsMjIuNjEwMTA0Njg3NDk5OTk4LDI5LjY0NTI3NTU4NTkzNzUsMjIuNjEwMTA0Njg3NDk5OTk4QzMxLjA4Njc3NTU4NTkzNzUsMjIuNjEwMTA0Njg3NDk5OTk4LDMyLjI1NTM3NTU4NTkzNzUsMjMuNzc4NzA0Njg3NSwzMi4yNTUzNzU1ODU5Mzc1LDI1LjIyMDIwNDY4NzVDMzIuMjU1Mzc1NTg1OTM3NSwyNS4zMzkyMDQ2ODc1LDMyLjI0NzI3NTU4NTkzNzUsMjUuNDU4MDA0Njg3NSwzMi4yMzEwNzU1ODU5Mzc1LDI1LjU3NTgwNDY4NzVDMzIuMTk2OTc1NTg1OTM3NSwyNS43NDUxMDQ2ODc1LDMyLjE3OTg3NTU4NTkzNzQ5NSwyNS45MTc1MDQ2ODc1LDMyLjE3OTg3NTU4NTkzNzQ5NSwyNi4wOTAyMDQ2ODc0OTk5OThDMzIuMTc5ODc1NTg1OTM3NDk1LDI3LjUzMTcwNDY4NzUsMzMuMzQ4Mzc1NTg1OTM3NTA0LDI4LjcwMDMwNDY4NzUsMzQuNzg5ODc1NTg1OTM3NSwyOC43MDAzMDQ2ODc1QzM2LjIzMTM3NTU4NTkzNzUsMjguNzAwMzA0Njg3NSwzNy4zOTk5NzU1ODU5Mzc1LDI3LjUzMTcwNDY4NzUsMzcuMzk5OTc1NTg1OTM3NSwyNi4wOTAyMDQ2ODc0OTk5OThDMzcuMzk5OTc1NTg1OTM3NSwyNC43Mjc5MDQ2ODc1LDM2LjM1MjE3NTU4NTkzNzUsMjMuNTk0NzA0Njg3NSwzNC45OTM5NzU1ODU5Mzc1LDIzLjQ4ODEwNDY4NzQ5OTk5OEwzNC45ODU3NzU1ODU5Mzc1LDIzLjQ3ODQwNDY4NzVDMzQuOTUzOTc1NTg1OTM3NSwyMy40Nzk1MDQ2ODc1LDM0LjkyMjA3NTU4NTkzNzUsMjMuNDgwMTA0Njg3NTAwMDAzLDM0Ljg5MDI3NTU4NTkzNzUsMjMuNDgwMTA0Njg3NTAwMDAzQzMzLjQ0ODc3NTU4NTkzNzUsMjMuNDgwMTA0Njg3NTAwMDAzLDMyLjI4MDE3NTU4NTkzNzUsMjIuMzExNjA0Njg3NSwzMi4yODAxNzU1ODU5Mzc1LDIwLjg3MDA1NDY4NzVDMzIuMjgwMTc1NTg1OTM3NSwyMC43MzgwNDQ2ODc1LDMyLjI5MDE3NTU4NTkzNzUwNCwyMC42MDYyOTQ2ODc1LDMyLjMxMDA3NTU4NTkzNzUsMjAuNDc1OTM0Njg3NUMzMi4zMTUxNzU1ODU5Mzc0OTYsMjAuNDQ4NzU0Njg3NSwzMi4zMTk3NzU1ODU5Mzc1LDIwLjQyMTQ5NDY4NzUsMzIuMzIzODc1NTg1OTM3NSwyMC4zOTQxNTQ2ODc1QzMyLjMyNzg3NTU4NTkzNzUwNSwyMC4zNzI2NzQ2ODc1LDMyLjMzMjE3NTU4NTkzNzUsMjAuMzUxMjE0Njg3NSwzMi4zMzY2NzU1ODU5Mzc1LDIwLjMyOTc5NDY4NzQ5OTk5OEwzMi4zMzMzNzU1ODU5Mzc1LDIwLjMyNTkxNDY4NzVDMzIuMzQ2OTc1NTg1OTM3NSwyMC4yMTc4MjQ2ODc1LDMyLjM1Mzg3NTU4NTkzNzUsMjAuMTA4OTk0Njg3NSwzMi4zNTM4NzU1ODU5Mzc1LDIwLjAwMDA1NDY4NzVDMzIuMzUzODc1NTg1OTM3NSwxOC42NTIyNDQ2ODc1LDMxLjMyNzU3NTU4NTkzNzUsMTcuNTI2MDg0Njg3NSwyOS45ODU1NzU1ODU5Mzc1LDE3LjQwMTIxNDY4NzVMMjkuOTc4Njc1NTg1OTM3NSwxNy4zOTI5NzQ2ODc1QzI5Ljk1MjQ3NTU4NTkzNzUsMTcuMzkzOTM0Njg3NSwyOS45MjYyNzU1ODU5Mzc1LDE3LjM5NDQ5NDY4NzUsMjkuOTAwMDc1NTg1OTM3NSwxNy4zOTQ2NjQ2ODc1QzI5Ljg0Nzk3NTU4NTkzNzUsMTcuMzkxNTQ0Njg3NSwyOS43OTU4NzU1ODU5Mzc1LDE3LjM4OTk4NDY4NzUsMjkuNzQzNzc1NTg1OTM3NSwxNy4zODk5ODQ2ODc1QzI5LjczNzY3NTU4NTkzNzUsMTcuMzg5OTg0Njg3NSwyOS43MzE2NzU1ODU5Mzc1LDE3LjM5MDAwNDY4NzUsMjkuNzI1Njc1NTg1OTM3NSwxNy4zOTAwNDQ2ODc1QzI4LjM4MTQ3NTU4NTkzNzUsMTcuMzEwMDU0Njg3NSwyNy4zMTEyNzU1ODU5Mzc1LDE2LjIxMjgzNDY4NzUsMjcuMjc0MDc1NTg1OTM3NSwxNC44NTc1OTQ2ODc1WiIgZmlsbC1ydWxlPSJldmVub2RkIiBmaWxsPSJ1cmwoI21hc3Rlcl9zdmcxXzE2OV8yNTkxMykiIGZpbGwtb3BhY2l0eT0iMSIvPjwvZz48L2c+PC9zdmc+",
+      "author": "HuyTech",
+      "repository": {
+        "url": "https://github.com/huytech/morrow-plugins",
+        "directory": "packages/memos-memory"
+      },
+      "metadata": {
+        "category": "memory"
+      },
+      "versions": [
+        {
+          "version": "0.6.8",
+          "publishTimestamp": 1797585018,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-plugins",
+            "commit": "4af970abf09feabfd4b64f69971788c6d2fa6798",
+            "path": "packages/memos-memory"
+          },
+          "engines": {
+            "dsh": ">=1.0.8 <2.0.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huytech/morrow-memory-memorix",
+      "title": {
+        "en": "Memorix Memory",
+        "vi": "Bộ nhớ Memorix"
+      },
+      "description": {
+        "en": "Connects Morrow to a local Memorix runtime with profile, working-note, verified-lesson, and automatic recall support.",
+        "vi": "Kết nối Morrow với Memorix cục bộ, hỗ trợ hồ sơ, ghi chú đang làm, bài học đã xác minh và tự động gợi nhớ."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSI+CiAgPHBhdGggZD0iTTUgNi41QzUgNC41NyA4LjEzIDMgMTIgM3M3IDEuNTcgNyAzLjVTMTUuODcgMTAgMTIgMTAgNSA4LjQzIDUgNi41WiIgZmlsbD0iI0UwQTMyNSIvPgogIDxwYXRoIGQ9Ik01IDYuNVYxMmMwIDEuOTMgMy4xMyAzLjUgNyAzLjVzNy0xLjU3IDctMy41VjYuNSIgc3Ryb2tlPSIjNkY1MjBEIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxwYXRoIGQ9Ik01IDEydjUuNUM1IDE5LjQzIDguMTMgMjEgMTIgMjFzNy0xLjU3IDctMy41VjEyIiBzdHJva2U9IiM2RjUyMEQiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHBhdGggZD0iTTUgMTJjMCAxLjkzIDMuMTMgMy41IDcgMy41czctMS41NyA3LTMuNSIgc3Ryb2tlPSIjRTBBMzI1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgo8L3N2Zz4K",
+      "author": "HuyTech",
+      "repository": {
+        "url": "https://github.com/huytech/morrow-plugins",
+        "directory": "packages/memorix-memory"
+      },
+      "metadata": {
+        "category": "memory"
+      },
+      "versions": [
+        {
+          "version": "0.8.2",
+          "publishTimestamp": 1797585018,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-plugins",
+            "commit": "4af970abf09feabfd4b64f69971788c6d2fa6798",
+            "path": "packages/memorix-memory"
+          },
+          "engines": {
+            "dsh": ">=1.0.8 <2.0.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huytech/morrow-image-generator",
+      "title": {
+        "en": "Image Generator",
+        "vi": "Tạo ảnh"
+      },
+      "description": {
+        "en": "Generates and edits images through OpenAI-compatible, xAI, and Gemini image APIs with inline conversation previews.",
+        "vi": "Tạo và chỉnh sửa ảnh qua API tương thích OpenAI, xAI và Gemini, kèm xem trước ngay trong cuộc trò chuyện."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTIiIGZpbGw9IiMxNzE3MTciLz4KICA8cGF0aCBkPSJNMTUgNDUgMjggMjlsOSAxMCA1LTYgOCAxMkgxNVoiIGZpbGw9IiNmNGI5NDIiLz4KICA8Y2lyY2xlIGN4PSI0MyIgY3k9IjIxIiByPSI2IiBmaWxsPSIjZmZmM2M0Ii8+Cjwvc3ZnPgo=",
+      "author": "HuyTech",
+      "repository": {
+        "url": "https://github.com/huytech/morrow-plugins",
+        "directory": "packages/image-generator"
+      },
+      "metadata": {
+        "category": "creative"
+      },
+      "versions": [
+        {
+          "version": "0.1.6",
+          "publishTimestamp": 1797585018,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-plugins",
+            "commit": "4af970abf09feabfd4b64f69971788c6d2fa6798",
+            "path": "packages/image-generator"
+          },
+          "engines": {
+            "dsh": ">=1.0.8 <2.0.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huytech/morrow-agent-agy-acp",
+      "title": {
+        "en": "Agy ACP Subagent",
+        "vi": "Subagent Agy ACP"
+      },
+      "description": {
+        "en": "Runs Agy CLI through the Agent Client Protocol as a visible Morrow subagent provider.",
+        "vi": "Chạy Agy CLI qua Agent Client Protocol như một nhà cung cấp subagent hiển thị trong Morrow."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTIiIGZpbGw9IiMxNzE4MWIiLz4KICA8cGF0aCBkPSJNMTcgMThoMzB2MjhIMTd6IiBmaWxsPSJub25lIiBzdHJva2U9IiNmM2I1MWIiIHN0cm9rZS13aWR0aD0iNCIvPgogIDxwYXRoIGQ9Im0yMyAyNyA3IDUtNyA1TTM0IDM4aDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y3ZjdmNSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg==",
+      "author": "HuyTech",
+      "repository": {
+        "url": "https://github.com/huytech/morrow-plugins",
+        "directory": "packages/agy-acp"
+      },
+      "metadata": {
+        "category": "assistant"
+      },
+      "versions": [
+        {
+          "version": "0.3.2",
+          "publishTimestamp": 1797585018,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-plugins",
+            "commit": "4af970abf09feabfd4b64f69971788c6d2fa6798",
+            "path": "packages/agy-acp"
+          },
+          "engines": {
+            "dsh": ">=1.1.2 <2.0.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huytech/morrow-assistant-inbox",
+      "title": {
+        "en": "Assistant Inbox",
+        "vi": "Hộp thư trợ lý"
+      },
+      "description": {
+        "en": "A structured inbox for reviewing assistant summaries and items collected from multiple sources.",
+        "vi": "Hộp thư có cấu trúc để xem lại bản tổng hợp và các mục trợ lý thu thập từ nhiều nguồn."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3QgeD0iOCIgeT0iMTAiIHdpZHRoPSI0OCIgaGVpZ2h0PSI0NCIgcng9IjgiIGZpbGw9IiNFN0I2NDAiLz48cGF0aCBkPSJNMTggMjNoMjhNMTggMzJoMjBNMTggNDFoMTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0MUYxNiIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI0NyIgY3k9IjQzIiByPSI5IiBmaWxsPSIjMjQxRjE2Ii8+PHBhdGggZD0ibTQzIDQzIDMgMyA1LTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4K",
+      "author": "HuyTech",
+      "repository": {
+        "url": "https://github.com/huytech/morrow-plugins",
+        "directory": "packages/assistant-inbox"
+      },
+      "metadata": {
+        "category": "assistant"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797585018,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-plugins",
+            "commit": "4af970abf09feabfd4b64f69971788c6d2fa6798",
+            "path": "packages/assistant-inbox"
+          },
+          "engines": {
+            "dsh": ">=1.0.8 <2.0.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huytech/morrow-pixel-office",
+      "title": {
+        "en": "Pixel Office",
+        "vi": "Văn phòng Pixel"
+      },
+      "description": {
+        "en": "A lightweight pixel-art office view that visualizes Morrow workspaces, sessions, and active agent teams.",
+        "vi": "Văn phòng pixel nhẹ để quan sát workspace, session và các nhóm agent đang hoạt động trong Morrow."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLlg4/ntKDlip7lhazlrqQiPg0KICA8cmVjdCB4PSIxMSIgeT0iOCIgd2lkdGg9IjQyIiBoZWlnaHQ9IjQ5IiByeD0iOSIgc3Ryb2tlPSIjNGI3YmVjIiBzdHJva2Utd2lkdGg9IjQiLz4NCiAgPHJlY3QgeD0iMjcuNSIgeT0iMiIgd2lkdGg9IjkiIGhlaWdodD0iNiIgcng9IjIiIGZpbGw9IiM0YjdiZWMiLz4NCiAgPHJlY3QgeD0iMTciIHk9IjE1IiB3aWR0aD0iOCIgaGVpZ2h0PSI4IiByeD0iMi41IiBmaWxsPSIjNGI3YmVjIi8+DQogIDxyZWN0IHg9IjI4IiB5PSIxNSIgd2lkdGg9IjgiIGhlaWdodD0iOCIgcng9IjIuNSIgZmlsbD0iIzliYjhmNSIvPg0KICA8cmVjdCB4PSIzOSIgeT0iMTUiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHJ4PSIyLjUiIGZpbGw9IiM0YjdiZWMiLz4NCiAgPHJlY3QgeD0iMTciIHk9IjI3IiB3aWR0aD0iOCIgaGVpZ2h0PSI4IiByeD0iMi41IiBmaWxsPSIjOWJiOGY1Ii8+DQogIDxyZWN0IHg9IjI4IiB5PSIyNyIgd2lkdGg9IjgiIGhlaWdodD0iOCIgcng9IjIuNSIgZmlsbD0iIzRiN2JlYyIvPg0KICA8cmVjdCB4PSIzOSIgeT0iMjciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHJ4PSIyLjUiIGZpbGw9IiM5YmI4ZjUiLz4NCiAgPHJlY3QgeD0iMTciIHk9IjM5IiB3aWR0aD0iOCIgaGVpZ2h0PSI4IiByeD0iMi41IiBmaWxsPSIjNGI3YmVjIi8+DQogIDxyZWN0IHg9IjM5IiB5PSIzOSIgd2lkdGg9IjgiIGhlaWdodD0iOCIgcng9IjIuNSIgZmlsbD0iIzRiN2JlYyIvPg0KICA8cmVjdCB4PSIyNyIgeT0iNDUiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMiIgcng9IjIuNSIgZmlsbD0iIzRiN2JlYyIvPg0KPC9zdmc+DQo=",
+      "author": "HuyTech",
+      "repository": {
+        "url": "https://github.com/huytech/morrow-plugins",
+        "directory": "packages/pixel-office"
+      },
+      "metadata": {
+        "category": "workspace"
+      },
+      "versions": [
+        {
+          "version": "0.1.3",
+          "publishTimestamp": 1797585018,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-plugins",
+            "commit": "4af970abf09feabfd4b64f69971788c6d2fa6798",
+            "path": "packages/pixel-office"
+          },
+          "engines": {
+            "dsh": ">=1.0.8 <2.0.0"
+          }
+        }
+      ]
+    }
+  ]
+}
