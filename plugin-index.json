@@ -70,6 +70,19 @@
       },
       "versions": [
         {
+          "version": "0.5.12",
+          "publishTimestamp": 1797929789,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-plugins",
+            "commit": "a2ad7dc90778e5c4ea362553331b1cbaadcda571",
+            "path": "packages/proactive-assistant"
+          },
+          "engines": {
+            "dsh": ">=1.0.8 <2.0.0"
+          }
+        },
+        {
           "version": "0.5.8",
           "publishTimestamp": 1797906679,
           "source": {
