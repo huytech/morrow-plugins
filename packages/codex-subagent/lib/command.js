@@ -1,5 +1,6 @@
 import { spawn } from 'node:child_process'
 import { existsSync } from 'node:fs'
+import { mkdir, writeFile } from 'node:fs/promises'
 import { createRequire } from 'node:module'
 import { homedir } from 'node:os'
 import { dirname, join } from 'node:path'
@@ -20,7 +21,9 @@ const TARGETS = {
 export const internals = {
   platform: process.platform,
   arch: process.arch,
+  mkdir,
   spawn,
+  writeFile,
 }
 
 export function codexExecutable() {
@@ -89,8 +92,8 @@ function windowsPowerShell() {
   return bundled !== undefined && existsSync(bundled) ? bundled : 'powershell.exe'
 }
 
-export function launchWindowsLogin(executable, home) {
-  const script = [
+function loginScript() {
+  return [
     "$Host.UI.RawUI.WindowTitle = 'Morrow Codex Login'",
     "Write-Host 'Morrow is opening Codex sign-in in your browser.' -ForegroundColor Yellow",
     "Write-Host 'Keep this window open until sign-in finishes.'",
@@ -100,22 +103,43 @@ export function launchWindowsLogin(executable, home) {
     "Write-Host ''; Write-Host ('Codex sign-in failed with exit code ' + $loginCode + '.') -ForegroundColor Red",
     "Read-Host 'Press Enter to close'",
     'exit $loginCode',
-  ].join('; ')
+  ].join('\r\n') + '\r\n'
+}
+
+export async function launchWindowsLogin(executable, home) {
+  await internals.mkdir(home, { recursive: true })
+  const scriptPath = join(home, 'morrow-codex-login.ps1')
+  await internals.writeFile(scriptPath, loginScript(), 'utf8')
+  const launcher = [
+    '$arguments = @(',
+    "  '-NoLogo', '-NoProfile', '-ExecutionPolicy', 'Bypass',",
+    "  '-File', $env:MORROW_CODEX_LOGIN_SCRIPT",
+    ')',
+    'Start-Process -FilePath $env:MORROW_POWERSHELL -ArgumentList $arguments -WindowStyle Normal',
+  ].join('\n')
   return new Promise((resolve, reject) => {
-    const child = internals.spawn(windowsPowerShell(), ['-NoLogo', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-Command', script], {
+    const powershell = windowsPowerShell()
+    const child = internals.spawn(powershell, ['-NoLogo', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-Command', launcher], {
       cwd: homedir(),
-      detached: true,
       env: {
         ...childEnvironment(home),
         MORROW_CODEX_EXECUTABLE: executable,
+        MORROW_CODEX_LOGIN_SCRIPT: scriptPath,
+        MORROW_POWERSHELL: powershell,
       },
-      stdio: 'ignore',
-      windowsHide: false,
+      stdio: ['ignore', 'ignore', 'pipe'],
+      windowsHide: true,
     })
+    const stderr = []
+    child.stderr.on('data', chunk => stderr.push(chunk))
     child.once('error', reject)
-    child.once('spawn', () => {
-      child.unref()
-      resolve()
+    child.once('close', (code) => {
+      if (code === 0) {
+        resolve()
+        return
+      }
+      const detail = Buffer.concat(stderr).toString('utf8').trim()
+      reject(new Error(detail || `PowerShell launcher exited with code ${String(code)}.`))
     })
   })
 }
