@@ -1,8 +1,6 @@
 - insert:
     - id: subagent-codex
       name: '@huytech/morrow-agent-codex'
-    - id: command-codex-auth
-      name: '@huytech/morrow-agent-codex/command'
     - id: tool-subagent-codex
       name: '@deepseek-ai/dsh-tool-subagent'
       config:

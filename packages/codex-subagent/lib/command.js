@@ -44,7 +44,7 @@ export function codexExecutable() {
   return resolved
 }
 
-function childEnvironment(home) {
+export function childEnvironment(home) {
   const env = {}
   for (const [key, value] of Object.entries(process.env)) {
     if (value === undefined || /(?:KEY|SECRET|TOKEN|PASSWORD|CREDENTIAL)/iu.test(key)) continue

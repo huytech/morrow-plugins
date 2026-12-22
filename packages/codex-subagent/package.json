@@ -1,11 +1,14 @@
 {
   "name": "@huytech/morrow-agent-codex",
-  "version": "0.1.3",
+  "version": "0.2.0",
   "description": "Morrow distribution of the official Codex subagent provider",
   "type": "module",
   "main": "./lib/index.js",
   "types": "./lib/types/index.d.ts",
   "icon": "./icon.svg",
+  "bin": {
+    "morrow-codex": "./lib/cli.js"
+  },
   "exports": {
     ".": {
       "types": "./lib/types/index.d.ts",
@@ -14,6 +17,10 @@
     "./command": {
       "types": "./lib/types/command.d.ts",
       "default": "./lib/command.js"
+    },
+    "./cli": {
+      "types": "./lib/types/cli.d.ts",
+      "default": "./lib/cli.js"
     },
     "./package.json": "./package.json",
     "./icon": "./icon.svg",
@@ -26,6 +33,7 @@
     "lib/index.js",
     "lib/provider.js",
     "lib/command.js",
+    "lib/cli.js",
     "lib/home.js",
     "lib/upstream.json",
     "lib/types/**/*.d.ts",
