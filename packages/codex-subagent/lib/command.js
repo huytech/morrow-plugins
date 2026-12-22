@@ -144,6 +144,42 @@ export async function launchWindowsLogin(executable, home) {
   })
 }
 
+export function showWindowsStatus(title, message, success) {
+  const script = [
+    'Add-Type -AssemblyName PresentationFramework',
+    '$icon = if ($env:MORROW_CODEX_STATUS_SUCCESS -eq \'1\') {',
+    '  [System.Windows.MessageBoxImage]::Information',
+    '} else {',
+    '  [System.Windows.MessageBoxImage]::Error',
+    '}',
+    '[System.Windows.MessageBox]::Show(',
+    '  $env:MORROW_CODEX_STATUS_MESSAGE,',
+    '  $env:MORROW_CODEX_STATUS_TITLE,',
+    '  [System.Windows.MessageBoxButton]::OK,',
+    '  $icon',
+    ') | Out-Null',
+  ].join('\n')
+  return new Promise((resolve, reject) => {
+    const child = internals.spawn(windowsPowerShell(), ['-NoLogo', '-NoProfile', '-STA', '-ExecutionPolicy', 'Bypass', '-Command', script], {
+      cwd: homedir(),
+      detached: true,
+      env: {
+        ...childEnvironment(defaultCodexHome()),
+        MORROW_CODEX_STATUS_MESSAGE: message,
+        MORROW_CODEX_STATUS_SUCCESS: success ? '1' : '0',
+        MORROW_CODEX_STATUS_TITLE: title,
+      },
+      stdio: 'ignore',
+      windowsHide: true,
+    })
+    child.once('error', reject)
+    child.once('spawn', () => {
+      child.unref()
+      resolve()
+    })
+  })
+}
+
 async function login(invocation) {
   if (invocation.rawInput.trim().length > 0) {
     return { kind: 'error', text: 'Usage: /codex-login' }
@@ -171,11 +207,24 @@ async function status(invocation) {
     const home = defaultCodexHome()
     const result = await runStatus(codexExecutable(), home, invocation.signal)
     const detail = result.output || `Codex exited with code ${String(result.code)}.`
+    if (internals.platform === 'win32') {
+      await showWindowsStatus(
+        'Morrow Codex Status',
+        `${detail}\n\nCodex home: ${home}`,
+        result.code === 0,
+      )
+    }
     return result.code === 0
       ? { kind: 'success', text: `${detail}\n\nCodex home: ${home}` }
       : { kind: 'error', text: `${detail}\n\nRun /codex-login to sign in.` }
   } catch (error) {
-    return { kind: 'error', text: `Could not check Codex login: ${error instanceof Error ? error.message : String(error)}` }
+    const detail = `Could not check Codex login: ${error instanceof Error ? error.message : String(error)}`
+    if (internals.platform === 'win32') {
+      try {
+        await showWindowsStatus('Morrow Codex Status', detail, false)
+      } catch {}
+    }
+    return { kind: 'error', text: detail }
   }
 }
 
