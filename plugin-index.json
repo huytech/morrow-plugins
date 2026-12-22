@@ -663,6 +663,41 @@
           }
         }
       ]
+    },
+    {
+      "name": "@huytech/morrow-lan-share",
+      "title": {
+        "en": "LAN Share",
+        "vi": "Chia sẻ LAN"
+      },
+      "description": {
+        "en": "Share files and short text between Morrow and trusted devices on the same local network.",
+        "vi": "Chia sẻ file và văn bản ngắn giữa Morrow với các thiết bị tin cậy trong cùng mạng nội bộ."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxMDI2NEQiLz4KICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjIwIiByPSI3IiBmaWxsPSIjRjVCOTQwIi8+CiAgPHBhdGggZD0iTTEyIDQzIDIyIDI1YzEuNy0zIDUuNi0zLjcgOC4yLTEuNUwzMiAyNWwtNi44IDYuMkwxNSA0NWMtMS40IDEuOC00LjEuMS0zLTJaIiBmaWxsPSIjRkZGN0U3Ii8+CiAgPHBhdGggZD0ibTUyIDQzLTEwLTE4Yy0xLjctMy01LjYtMy43LTguMi0xLjVMMzIgMjVsNi44IDYuMkw0OSA0NWMxLjQgMS44IDQuMS4xIDMtMloiIGZpbGw9IiNGRkY3RTciLz4KICA8cGF0aCBkPSJtMzIgMjcgOC41IDE4aC0xN1oiIGZpbGw9IiNGRkY3RTciLz4KICA8Y2lyY2xlIGN4PSI1MCIgY3k9IjQ5IiByPSIxMCIgZmlsbD0iI0Y1Qjk0MCIgc3Ryb2tlPSIjMTAyNjREIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cGF0aCBkPSJNNDQuNSA0OWgxMW0tMy0zIDMgMy0zIDNtLTUtNi0zIDMgMyAzIiBmaWxsPSJub25lIiBzdHJva2U9IiMxMDI2NEQiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg==",
+      "author": "HuyTech",
+      "repository": {
+        "url": "https://github.com/huytech/morrow-plugins",
+        "directory": "packages/lan-share"
+      },
+      "metadata": {
+        "category": "workspace"
+      },
+      "versions": [
+        {
+          "version": "0.3.3",
+          "publishTimestamp": 1797935314,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-plugins",
+            "commit": "2c30b0a570c869bf531f7f5343b40bf30849da26",
+            "path": "packages/lan-share"
+          },
+          "engines": {
+            "dsh": ">=1.1.5 <2.0.0"
+          }
+        }
+      ]
     }
   ]
 }
