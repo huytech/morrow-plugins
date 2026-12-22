@@ -1,6 +1,6 @@
 {
   "name": "@huytech/morrow-agent-codex",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Morrow distribution of the official Codex subagent provider",
   "type": "module",
   "main": "./lib/index.js",
@@ -11,6 +11,10 @@
       "types": "./lib/types/index.d.ts",
       "default": "./lib/index.js"
     },
+    "./command": {
+      "types": "./lib/types/command.d.ts",
+      "default": "./lib/command.js"
+    },
     "./package.json": "./package.json",
     "./icon": "./icon.svg",
     "./cordis.patch.yml": "./cordis.patch.yml",
@@ -20,6 +24,9 @@
     "cordis.patch.yml",
     "icon.svg",
     "lib/index.js",
+    "lib/provider.js",
+    "lib/command.js",
+    "lib/home.js",
     "lib/upstream.json",
     "lib/types/**/*.d.ts",
     "lib/types/**/*.d.ts.map",
