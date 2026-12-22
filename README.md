@@ -22,6 +22,7 @@ Morrow reads `plugin-index.json` from the default branch. Every listed version p
 - Pixel Office
 - Morrow Follow-ups
 - Morrow Pet
+- LAN Share
 
 Packages are installed only when selected in Morrow. Merely loading the catalog does not add plugin runtime cost to the app.
 

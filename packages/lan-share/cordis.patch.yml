@@ -1,0 +1,3 @@
+- insert:
+    - id: lan-share
+      name: '@huytech/morrow-lan-share'
