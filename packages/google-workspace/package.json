@@ -1,6 +1,6 @@
 {
   "name": "@huytech/morrow-connector-google-workspace",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Standalone Google Workspace connector for Morrow",
   "type": "module",
   "main": "lib/index.js",

@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Memorix Memory",
-    "description": "Add an independently installed Memorix runtime to Morrow Connectors."
+    "description": "Connects Morrow to a local Memorix runtime with profile, working-note, verified-lesson, and automatic recall support."
   }
 }

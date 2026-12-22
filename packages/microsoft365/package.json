@@ -1,6 +1,6 @@
 {
   "name": "@huytech/morrow-connector-microsoft365",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "Standalone Microsoft 365 connector for Morrow with delegated Graph read/write tools and plugin configuration",
   "type": "module",
   "main": "lib/index.js",

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Agy ACP Subagent",
+    "description": "Runs Agy CLI through the Agent Client Protocol as a visible Morrow subagent provider."
+  }
+}

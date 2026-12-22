@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Subagent Agy ACP",
+    "description": "Chạy Agy CLI qua Agent Client Protocol như một nhà cung cấp subagent hiển thị trong Morrow."
+  }
+}

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Morrow Pixel Office",
-    "description": "A pixel-art office for all your sessions: every workspace is a building, every session a floor, and every agent team its own little office. Watch who is working, then click through to any session."
+    "title": "Pixel Office",
+    "description": "A lightweight pixel-art office view that visualizes Morrow workspaces, sessions, and active agent teams."
   }
 }

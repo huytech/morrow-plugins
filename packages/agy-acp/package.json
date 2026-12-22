@@ -1,6 +1,6 @@
 {
   "name": "@huytech/morrow-agent-agy-acp",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Standalone Agy ACP subagent provider bundle for Morrow",
   "type": "module",
   "main": "./lib/index.js",
@@ -18,7 +18,8 @@
     "./acp": "./lib/acp.js",
     "./package.json": "./package.json",
     "./icon": "./icon.svg",
-    "./cordis.patch.yml": "./cordis.patch.yml"
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
   },
   "files": [
     "cordis.patch.yml",
@@ -28,7 +29,8 @@
     "lib/acp.js",
     "lib/types/**/*.d.ts",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "locale/*.json"
   ],
   "license": "MIT",
   "engines": {

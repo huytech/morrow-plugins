@@ -1,6 +1,6 @@
 {
   "name": "@huytech/morrow-memory-memorix",
-  "version": "0.8.2",
+  "version": "0.8.3",
   "description": "Memorix connector with profile, working-note, and verified-lesson memory for Morrow",
   "type": "module",
   "main": "./index.js",

@@ -1,6 +1,6 @@
 {
   "name": "@huytech/morrow-image-generator",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Standalone OpenAI-compatible image generation plugin for Morrow",
   "type": "module",
   "main": "./index.js",
@@ -10,7 +10,8 @@
     "./client": "./client.js",
     "./package.json": "./package.json",
     "./icon": "./icon.svg",
-    "./cordis.patch.yml": "./cordis.patch.yml"
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
   },
   "files": [
     "index.js",
@@ -19,7 +20,8 @@
     "icon.svg",
     "README.md",
     "LICENSE",
-    "THIRD-PARTY-NOTICES.md"
+    "THIRD-PARTY-NOTICES.md",
+    "locale/*.json"
   ],
   "license": "MIT",
   "engines": {

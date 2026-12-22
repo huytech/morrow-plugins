@@ -1,6 +1,6 @@
 {
   "name": "@huytech/morrow-memory-memos",
-  "version": "0.6.8",
+  "version": "0.6.9",
   "description": "Morrow compatibility bundle for the official MemOS local memory plugin",
   "type": "module",
   "main": "./lib/index.js",
@@ -17,7 +17,8 @@
     },
     "./package.json": "./package.json",
     "./icon": "./icon.svg",
-    "./cordis.patch.yml": "./cordis.patch.yml"
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
   },
   "files": [
     "cordis.patch.yml",
@@ -27,7 +28,8 @@
     "icon.svg",
     "README.md",
     "LICENSE",
-    "THIRD-PARTY-NOTICES.md"
+    "THIRD-PARTY-NOTICES.md",
+    "locale/*.json"
   ],
   "license": "MIT",
   "engines": {

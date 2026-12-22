@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Microsoft 365",
-    "description": "Connect Microsoft Graph for Teams, SharePoint, OneDrive, Planner, Outlook Mail, and Calendar read/write tools."
+    "description": "Connects Morrow to Outlook, Calendar, Teams, SharePoint, Planner, and OneDrive with delegated Microsoft Graph access."
   }
 }

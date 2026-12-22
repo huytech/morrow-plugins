@@ -1,6 +1,6 @@
 {
   "name": "@huytech/morrow-proactive-assistant",
-  "version": "0.5.7",
+  "version": "0.5.8",
   "description": "Standalone proactive follow-ups for Morrow",
   "type": "module",
   "main": "lib/index.js",
@@ -16,7 +16,8 @@
       "default": "./lib/client.js"
     },
     "./package.json": "./package.json",
-    "./cordis.patch.yml": "./cordis.patch.yml"
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
   },
   "files": [
     "cordis.patch.yml",
@@ -25,7 +26,8 @@
     "lib/client.js",
     "lib/types/**/*.d.ts",
     "helper/toast/bin/MorrowFollowupToast.exe",
-    "README.md"
+    "README.md",
+    "locale/*.json"
   ],
   "license": "MIT",
   "engines": {

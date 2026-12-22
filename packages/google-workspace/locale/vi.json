@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Google Workspace",
-    "description": "Kết nối tài khoản Google cá nhân cho Gmail, Calendar, Drive, Danh bạ và Tasks."
+    "description": "Kết nối Gmail, Google Calendar, Drive, Contacts và Tasks với Morrow bằng thông tin OAuth cá nhân."
   }
 }

@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Google Workspace",
-    "description": "Connect a personal Google account for Gmail, Calendar, Drive, Contacts, and Tasks tools."
+    "description": "Connects Gmail, Google Calendar, Drive, Contacts, and Tasks to Morrow through personal OAuth credentials."
   }
 }

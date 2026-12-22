@@ -16,9 +16,13 @@ Morrow reads `plugin-index.json` from the default branch. Every listed version p
 - Memorix Memory
 - Image Generator
 - Agy ACP Subagent
+- Codex Subagent
+- Claude Code Subagent
 - Assistant Inbox
 - Pixel Office
 - Morrow Follow-ups
 - Morrow Pet
 
 Packages are installed only when selected in Morrow. Merely loading the catalog does not add plugin runtime cost to the app.
+
+Packages installed from a pinned Git catalog entry can be upgraded from **Discover** when a newer compatible version in the same repository and package directory is published. Local `file:` and `.tgz` installs must be migrated to a market entry once before Discover can update them.

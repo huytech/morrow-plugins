@@ -1,0 +1,60 @@
+{
+  "name": "@huytech/morrow-agent-claude-code",
+  "version": "0.1.1",
+  "description": "Morrow distribution of the official Claude Code subagent provider",
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./lib/types/index.d.ts",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "icon.svg",
+    "lib/index.js",
+    "lib/upstream.json",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "README.md",
+    "LICENSE",
+    "locale/*.json"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.22.3",
+    "dsh": ">=1.1.6 <2.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "0.3.263",
+    "@anthropic-ai/sdk": "0.93.0",
+    "@modelcontextprotocol/sdk": "^1.31.0",
+    "zod": "4.6.6"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.2.0",
+    "@deepseek-ai/dsh-brand": ">=1.1.6 <2.0.0",
+    "@deepseek-ai/dsh-subagent": ">=1.1.6 <2.0.0",
+    "@deepseek-ai/dsh-subprocess": ">=1.1.6 <2.0.0",
+    "@deepseek-ai/dsh-timeout": ">=1.1.6 <2.0.0",
+    "@deepseek-ai/dsh-tool-subagent": ">=1.1.6 <2.0.0",
+    "@deepseek-ai/schemastery": "~3.20.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huytech/morrow-plugins.git",
+    "directory": "packages/claude-code-subagent"
+  }
+}
