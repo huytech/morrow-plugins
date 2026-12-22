@@ -489,6 +489,19 @@
       },
       "versions": [
         {
+          "version": "0.1.1",
+          "publishTimestamp": 1797911088,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-plugins",
+            "commit": "3f5a572d9ffd9d1eb9a8de8553256e1032d55c80",
+            "path": "packages/codex-subagent"
+          },
+          "engines": {
+            "dsh": ">=1.1.6 <2.0.0"
+          }
+        },
+        {
           "version": "0.1.0",
           "publishTimestamp": 1797906679,
           "source": {
