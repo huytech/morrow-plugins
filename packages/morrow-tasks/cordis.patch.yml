@@ -1,0 +1,3 @@
+- insert:
+    - id: morrow-tasks
+      name: '@huytech/morrow-tasks'

@@ -1,0 +1,31 @@
+import type { Context } from '@deepseek-ai/cordis';
+import type { CloudConfigurationInput, TaskDraft, TasksSnapshot, TaskStatus } from './types.ts';
+export declare const DEFAULT_SERVER_URL = "https://morrow-tasks-cloud.huynp-dev.workers.dev";
+export declare class TasksController {
+    private readonly ctx;
+    private readonly store;
+    private readonly cloud;
+    private revision;
+    private phase;
+    private envelopeConfigured;
+    private error?;
+    private tasks;
+    private readonly listeners;
+    private syncQueue;
+    constructor(ctx: Context);
+    close(): void;
+    snapshot(): TasksSnapshot;
+    private changed;
+    waitForChange(revision: number, signal: AbortSignal): Promise<TasksSnapshot>;
+    configure(input: CloudConfigurationInput): Promise<TasksSnapshot>;
+    unlock(password: string): Promise<TasksSnapshot>;
+    lock(): TasksSnapshot;
+    exportConnection(password: string): Promise<string>;
+    importConnection(document: string, password: string): Promise<TasksSnapshot>;
+    save(draft: TaskDraft): Promise<TasksSnapshot>;
+    setStatus(id: string, status: TaskStatus): Promise<TasksSnapshot>;
+    delete(id: string): Promise<TasksSnapshot>;
+    sync(): Promise<TasksSnapshot>;
+    private scheduleSync;
+    private requireUnlocked;
+}

@@ -1,0 +1,69 @@
+{
+  "name": "@huytech/morrow-tasks",
+  "version": "0.4.3",
+  "description": "Encrypted local-first task vault, cloud sync, and agent tools for Morrow",
+  "packageManager": "pnpm@11.28.5",
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "icon.svg",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "README.md",
+    "locale/*.json"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huytech/morrow-plugins.git",
+    "directory": "packages/morrow-tasks"
+  },
+  "engines": {
+    "node": ">=24.22.3",
+    "dsh": ">=1.1.5 <2.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-primitives",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ],
+      "platform": "web"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.2.0-alpha.3",
+    "@deepseek-ai/dsh-credentials": ">=1.1.5 <2.0.0",
+    "@deepseek-ai/dsh-tools": ">=1.1.5 <2.0.0",
+    "@deepseek-ai/dsh-typert-protocol": ">=1.1.5 <2.0.0",
+    "@deepseek-ai/dsh-typert-registry": ">=1.1.5 <2.0.0"
+  },
+  "dependencies": {
+    "zod": "4.6.6"
+  }
+}
