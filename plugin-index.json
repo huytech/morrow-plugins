@@ -275,6 +275,19 @@
       },
       "versions": [
         {
+          "version": "0.6.10",
+          "publishTimestamp": 1797992119,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-plugins",
+            "commit": "1e01e04a78976a01cfe5ba282a0c2f1fe92f40c5",
+            "path": "packages/memos-memory"
+          },
+          "engines": {
+            "dsh": ">=1.0.8 <2.0.0"
+          }
+        },
+        {
           "version": "0.6.9",
           "publishTimestamp": 1797906679,
           "source": {
