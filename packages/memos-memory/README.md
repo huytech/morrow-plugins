@@ -131,6 +131,33 @@ let pnpm resolve `@memtensor/memos-local-plugin` from npm. Keeping the bundled
 declaration in a Git package without the bundled files creates a small package
 that appears installed but cannot start MemOS after a clean uninstall.
 
+## Recovery after a failed update or uninstall
+
+Public Git release `0.6.9` could leave MemOS appearing installed without its
+runtime after a clean uninstall. Release `0.6.10` repairs that package layout
+and can upgrade the incomplete installation directly; do not delete the MemOS
+data directory.
+
+1. Exit Morrow completely and confirm Task Manager has no `Morrow.exe` process.
+2. Start Morrow, open **Discover**, refresh the catalog, and update or install
+   **MemOS Memory 0.6.10** or newer.
+3. Allow the first installation to finish. It downloads roughly 430 MB of
+   runtime dependencies and can take longer than an ordinary plugin update.
+4. Restart Morrow, open **Plugins > MemOS**, and use **Open Viewer** to verify
+   the local service.
+
+If Discover still reports the old package as installed, exit Morrow and run
+this command from PowerShell or Command Prompt:
+
+```powershell
+morrow plugin --profile next add "git+https://github.com/huytech/morrow-plugins.git#1e01e04a78976a01cfe5ba282a0c2f1fe92f40c5&path:/packages/memos-memory" --config.auto-install-peers=false
+```
+
+This command replaces the broken package files but preserves
+`%DSH_HOME%/memos-plugin`, including the SQLite database, `SOUL.md`,
+`MEMORY.md`, and model configuration. Do not manually remove that data folder
+unless the intention is to erase long-term memory.
+
 ## Upgrade
 
 Update the pinned MemOS dependency only after reviewing its release notes,
