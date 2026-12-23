@@ -711,6 +711,111 @@
           }
         }
       ]
+    },
+    {
+      "name": "@huytech/morrow-html-studio-skills",
+      "title": {
+        "en": "HTML Studio",
+        "vi": "HTML Studio"
+      },
+      "description": {
+        "en": "A focused HTML design workflow combining UI/UX research, frontend art direction, implementation guidance, and final review.",
+        "vi": "Quy trình thiết kế HTML kết hợp nghiên cứu UI/UX, định hướng frontend, hướng dẫn triển khai và kiểm tra hoàn thiện."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxMDI2NEQiLz4KICA8cGF0aCBkPSJNMTcgMTdoMzB2MzBIMTd6IiBmaWxsPSIjRkZGN0U3Ii8+CiAgPHBhdGggZD0ibTI3IDI2LTYgNiA2IDZNMzcgMjZsNiA2LTYgNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTAyNjREIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Im0zNCAyMy01IDE4IiBzdHJva2U9IiNGNUI5NDAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+Cjwvc3ZnPgo=",
+      "author": "HuyTech",
+      "repository": {
+        "url": "https://github.com/huytech/morrow-plugins",
+        "directory": "packages/html-studio"
+      },
+      "metadata": {
+        "category": "creative"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798011925,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-plugins",
+            "commit": "0054d643b6411f6c44ea38edae95c3accb4fe14d",
+            "path": "packages/html-studio"
+          },
+          "engines": {
+            "dsh": ">=1.1.5 <2.0.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huytech/morrow-tasks",
+      "title": {
+        "en": "Morrow Tasks",
+        "vi": "Công việc"
+      },
+      "description": {
+        "en": "An encrypted local-first task vault with optional Cloudflare sync and agent tools.",
+        "vi": "Vault công việc mã hóa local-first, có đồng bộ Cloudflare tùy chọn và công cụ cho agent."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3QgeD0iOCIgeT0iOCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTIiIGZpbGw9IiNFN0I2NDAiLz4KICA8cGF0aCBkPSJtMTcgMjIgMyAzIDUtNk0zMCAyMmgxN00xNyAzM2wzIDMgNS02TTMwIDMzaDE3TTE3IDQ0bDMgMyA1LTZNMzAgNDRoMTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0MUYxNiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg==",
+      "author": "HuyTech",
+      "repository": {
+        "url": "https://github.com/huytech/morrow-plugins",
+        "directory": "packages/morrow-tasks"
+      },
+      "metadata": {
+        "category": "workspace"
+      },
+      "versions": [
+        {
+          "version": "0.4.3",
+          "publishTimestamp": 1798011925,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-plugins",
+            "commit": "0054d643b6411f6c44ea38edae95c3accb4fe14d",
+            "path": "packages/morrow-tasks"
+          },
+          "engines": {
+            "dsh": ">=1.1.5 <2.0.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huytech/morrow-emoji-font",
+      "title": {
+        "en": "Modern Emoji",
+        "vi": "Emoji hiện đại"
+      },
+      "description": {
+        "en": "Adds a lightweight modern color emoji fallback for Morrow on older Windows systems.",
+        "vi": "Bổ sung font emoji màu hiện đại, nhẹ cho Morrow trên các bản Windows cũ."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3QgeD0iOCIgeT0iOCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTMiIGZpbGw9IiNGMkI4NUIiLz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI4IiByPSIzIiBmaWxsPSIjNEEzNDFEIi8+CiAgPGNpcmNsZSBjeD0iNDAiIGN5PSIyOCIgcj0iMyIgZmlsbD0iIzRBMzQxRCIvPgogIDxwYXRoIGQ9Ik0yMiAzOWMzIDQgNyA2IDEwIDZzNy0yIDEwLTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRBMzQxRCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNNDYgMzRjNCA1IDMgMTAtMSAxMi00LTItNS03LTEtMTJsMS0yIDEgMloiIGZpbGw9IiM1QUE5RTYiLz4KPC9zdmc+Cg==",
+      "author": "HuyTech",
+      "repository": {
+        "url": "https://github.com/huytech/morrow-plugins",
+        "directory": "packages/emoji-font"
+      },
+      "metadata": {
+        "category": "desktop"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798011925,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-plugins",
+            "commit": "0054d643b6411f6c44ea38edae95c3accb4fe14d",
+            "path": "packages/emoji-font"
+          },
+          "engines": {
+            "dsh": ">=1.1.5 <2.0.0"
+          }
+        }
+      ]
     }
   ]
 }
