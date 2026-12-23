@@ -124,6 +124,13 @@ MemOS's transitive installation scripts. This package is intentionally larger
 than the source-only releases through `0.6.5`, but its first installation is
 deterministic on a machine without a warmed pnpm store.
 
+Git-backed Plugin Market releases must use `scripts/public-manifest.mjs` when
+copying this package to the public runtime repository. The public Git tree does
+not commit `node_modules`, so its manifest must omit `bundledDependencies` and
+let pnpm resolve `@memtensor/memos-local-plugin` from npm. Keeping the bundled
+declaration in a Git package without the bundled files creates a small package
+that appears installed but cannot start MemOS after a clean uninstall.
+
 ## Upgrade
 
 Update the pinned MemOS dependency only after reviewing its release notes,

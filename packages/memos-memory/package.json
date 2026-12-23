@@ -1,6 +1,6 @@
 {
   "name": "@huytech/morrow-memory-memos",
-  "version": "0.6.9",
+  "version": "0.6.10",
   "description": "Morrow compatibility bundle for the official MemOS local memory plugin",
   "type": "module",
   "main": "./lib/index.js",
@@ -32,6 +32,11 @@
     "locale/*.json"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huytech/morrow-plugins.git",
+    "directory": "packages/memos-memory"
+  },
   "engines": {
     "node": ">=24.22.3",
     "dsh": ">=1.0.8 <2.0.0"
@@ -57,9 +62,6 @@
     "@memtensor/memos-local-plugin": "2.0.21",
     "zod": "4.6.6"
   },
-  "bundledDependencies": [
-    "@memtensor/memos-local-plugin"
-  ],
   "peerDependencies": {
     "@deepseek-ai/cordis": "~4.2.0-alpha.3",
     "@deepseek-ai/dsh-agent": ">=1.0.8 <2.0.0",
@@ -75,10 +77,5 @@
     "@deepseek-ai/dsh-typert-protocol": ">=1.0.8 <2.0.0",
     "@deepseek-ai/dsh-typert-registry": ">=1.0.8 <2.0.0",
     "@deepseek-ai/schemastery": "~3.20.0-alpha.3"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/huytech/morrow-plugins.git",
-    "directory": "packages/memos-memory"
   }
 }
