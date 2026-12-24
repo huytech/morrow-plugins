@@ -838,12 +838,12 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798083223,
+          "version": "0.1.1",
+          "publishTimestamp": 1798083594,
           "source": {
             "type": "git",
             "url": "https://github.com/huytech/morrow-plugins",
-            "commit": "0d84f5756881257c8ec562464e06c90a1bee438d",
+            "commit": "1c6824a61f774e72bbb9c9162cb983cf4b9a3fce",
             "path": "packages/auxiliary-models"
           },
           "engines": {
