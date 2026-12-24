@@ -1,6 +1,6 @@
 {
   "name": "@huytech/morrow-auxiliary-models",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Provider-neutral auxiliary model settings for Morrow background tasks",
   "packageManager": "pnpm@11.28.5",
   "type": "module",
@@ -58,5 +58,13 @@
   "peerDependencies": {
     "@deepseek-ai/cordis": "~4.2.0-alpha.1",
     "@deepseek-ai/dsh-client-ui-settings": ">=1.2.0 <2.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/cordis": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-client-ui-settings": {
+      "optional": true
+    }
   }
 }
