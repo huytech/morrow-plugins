@@ -851,6 +851,41 @@
           }
         }
       ]
+    },
+    {
+      "name": "@huytech/morrow-my-day",
+      "title": {
+        "en": "My Day",
+        "vi": "My Day"
+      },
+      "description": {
+        "en": "Scans Gmail, Outlook, calendars, and Microsoft Teams into a concise AI-prioritized daily briefing.",
+        "vi": "Quét Gmail, Outlook, lịch và Microsoft Teams thành bản tổng hợp ngày được AI ưu tiên."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+CiAgPHJlY3QgeD0iOCIgeT0iOCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iOCIgZmlsbD0iI0UxQjQwMCIvPgogIDxwYXRoIGQ9Ik0xOCAyNWgyOE0xOCAzNWgxOE0xOCA0NWgxMCIgc3Ryb2tlPSIjMTcxNzE3IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik00MyAzOXYxMk0zNyA0NWgxMiIgc3Ryb2tlPSIjMTcxNzE3IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K",
+      "author": "HuyTech",
+      "repository": {
+        "url": "https://github.com/huytech/morrow-plugins",
+        "directory": "packages/my-day"
+      },
+      "metadata": {
+        "category": "assistant"
+      },
+      "versions": [
+        {
+          "version": "0.3.3",
+          "publishTimestamp": 1798104828,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/huytech/morrow-plugins",
+            "commit": "88fda2e8daf5b9567be517613f7ca40ff92fb294",
+            "path": "packages/my-day"
+          },
+          "engines": {
+            "dsh": ">=1.2.1 <2.0.0"
+          }
+        }
+      ]
     }
   ]
 }
