@@ -19,6 +19,7 @@ Morrow reads `plugin-index.json` from the default branch. Every listed version p
 - Codex Subagent
 - Claude Code Subagent
 - Assistant Inbox
+- My Day
 - Pixel Office
 - Morrow Follow-ups
 - Morrow Pet

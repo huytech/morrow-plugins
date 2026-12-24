@@ -1,0 +1,102 @@
+{
+  "name": "@huytech/morrow-my-day",
+  "version": "0.3.3",
+  "description": "Independent proactive workday scanner and briefing for Morrow",
+  "packageManager": "pnpm@11.28.5",
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "icon.svg",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "README.md",
+    "LICENSE",
+    "locale/*.json"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huytech/morrow-plugins.git",
+    "directory": "packages/my-day"
+  },
+  "engines": {
+    "node": ">=24.22.3",
+    "dsh": ">=1.2.1 <2.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-primitives",
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ],
+      "platform": "web"
+    }
+  },
+  "dependencies": {
+    "@azure/msal-node": "7.2.4",
+    "google-auth-library": "10.7.0",
+    "zod": "4.6.6"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.2.0-alpha.3",
+    "@deepseek-ai/dsh-agent-default-model": ">=1.2.1 <2.0.0",
+    "@deepseek-ai/dsh-credentials": ">=1.2.1 <2.0.0",
+    "@deepseek-ai/dsh-llm": ">=1.2.1 <2.0.0",
+    "@deepseek-ai/dsh-settings": ">=1.2.1 <2.0.0",
+    "@deepseek-ai/dsh-typert-protocol": ">=1.2.1 <2.0.0",
+    "@deepseek-ai/dsh-typert-registry": ">=1.2.1 <2.0.0",
+    "@deepseek-ai/schemastery": "~3.20.0-alpha.3"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/cordis": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-agent-default-model": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-credentials": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-llm": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-settings": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-typert-protocol": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-typert-registry": {
+      "optional": true
+    },
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    }
+  }
+}
