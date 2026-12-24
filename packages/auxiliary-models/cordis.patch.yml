@@ -1,0 +1,3 @@
+- insert:
+    - id: morrow-auxiliary-models
+      name: '@huytech/morrow-auxiliary-models'
